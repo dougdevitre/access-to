@@ -21,8 +21,13 @@ SCOPE="${3:-nationwide}"
 
 CONFIG_DIR="$SCRIPT_DIR/../config"
 
-# Validate pillar
-VALID_PILLARS=("hub" "housing" "jobs" "health" "business" "services" "education" "safety")
+# Validate pillar against the registry schema, so a new pillar needs no edit here
+SCHEMA_FILE="$SCRIPT_DIR/../schemas/repos.schema.json"
+mapfile -t VALID_PILLARS < <(jq -r '.properties.repos.items.properties.pillar.enum[]' "$SCHEMA_FILE")
+if [ "${#VALID_PILLARS[@]}" -eq 0 ]; then
+  log_error "Could not read the pillar list from $SCHEMA_FILE"
+  exit 1
+fi
 PILLAR_VALID=false
 for P in "${VALID_PILLARS[@]}"; do [ "$P" = "$PILLAR" ] && PILLAR_VALID=true; done
 if [ "$PILLAR_VALID" = false ]; then

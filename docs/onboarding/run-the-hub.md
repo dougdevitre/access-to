@@ -36,7 +36,7 @@ flowchart LR
 ```mermaid
 flowchart TD
     A["Create the repo on GitHub"] --> B{"Is the pillar new?"}
-    B -->|"Yes"| C["Add the pillar to the schema,<br/>both scripts, labels.json<br/>and icons.json"]
+    B -->|"Yes"| C["Add the pillar to the schema,<br/>validate-config.sh,<br/>labels.json and icons.json"]
     B -->|"No"| D["Run onboard-repo.sh"]
     C --> D
     D --> E["Add it to repos.json"]
@@ -70,7 +70,7 @@ npm ci && npx jest --ci
 ```
 
 - Scope is `missouri`, `nationwide` or `global`.
-- A new pillar goes in `repos.schema.json`, `validate-config.sh`, `onboard-repo.sh`, `labels.json` and `icons.json`.
+- A new pillar goes in `repos.schema.json`, `validate-config.sh`, `labels.json` and `icons.json`.
 - For a private repo, set `visibility` to `private`. The site then hides its repo link.
 
 ## The regular checks

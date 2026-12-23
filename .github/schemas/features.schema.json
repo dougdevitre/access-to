@@ -1,0 +1,240 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/dougdevitre/access-to/schemas/features.schema.json",
+  "title": "Access To Skill Feature List",
+  "description": "Names every feature of one skill once (features.json at the root of the skill's repo). The skill, its install zip and its web app are all checked against this file by .github/scripts/check-features.sh, so they cannot drift apart without a check failing.",
+  "type": "object",
+  "required": ["format", "skill", "updated", "audiences", "features"],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "Optional pointer to this schema, for editors"
+    },
+    "format": {
+      "const": 1,
+      "description": "Version of this format"
+    },
+    "skill": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*$",
+      "patternHint": "lowercase letters, digits and hyphens, starting with a letter (for example access-to-jobs)",
+      "description": "Repo name, as in the hub's repos.json (for example access-to-jobs)"
+    },
+    "skill_file": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Path to SKILL.md in the repo. Defaults to SKILL.md. The folder that holds it is the root of the install zip."
+    },
+    "updated": {
+      "type": "string",
+      "format": "date",
+      "description": "Date this list was last reviewed against the skill"
+    },
+    "languages": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z]{2}(-[A-Z]{2})?$",
+        "patternHint": "a two-letter language code such as en or es (a region may follow, as in es-MX)"
+      },
+      "description": "Languages the skill answers in. Defaults to en."
+    },
+    "audiences": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Who the skill serves. Features name these by id.",
+      "items": {
+        "type": "object",
+        "required": ["id", "label"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]*$",
+            "patternHint": "lowercase letters, digits and hyphens, starting with a letter"
+          },
+          "label": { "type": "string", "minLength": 1, "maxLength": 60 }
+        },
+        "additionalProperties": false
+      }
+    },
+    "command_sources": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 1 },
+      "description": "Files in the repo that list the skill's slash commands in backticks (for example `/resume`). Every command found in them must be a feature here, and every feature command must be found in them."
+    },
+    "command_ignore": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^/[a-z][a-z0-9-]*$",
+        "patternHint": "a slash, then lowercase letters, digits and hyphens (for example /command)"
+      },
+      "description": "Slash commands written in the command sources that are not features (for example a placeholder such as /command)"
+    },
+    "cover": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 1 },
+      "description": "Folders whose every file must belong to a feature (appear in some feature's references). Use it for folders that hold one file per feature, such as modules/ or templates/."
+    },
+    "cover_ignore": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 1 },
+      "description": "Files inside the cover folders that are not features (for example templates/README.md)"
+    },
+    "features": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/feature" }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "feature": {
+      "type": "object",
+      "required": ["id", "title", "audience", "mode", "prompt", "output", "risk", "status"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$",
+          "patternHint": "lowercase letters, digits and hyphens, starting with a letter",
+          "maxLength": 40,
+          "description": "Short name that never changes. The web app uses it in addresses."
+        },
+        "command": {
+          "type": "string",
+          "pattern": "^/[a-z][a-z0-9-]*$",
+          "patternHint": "a slash, then lowercase letters, digits and hyphens (for example /resume)",
+          "description": "The slash command, if the skill has one for this feature"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "description": "What a person sees, in plain words"
+        },
+        "summary": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "One line under the title"
+        },
+        "group": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60,
+          "description": "The module, pod or track this feature sits in, for grouping in the app"
+        },
+        "audience": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "string" },
+          "description": "Ids from audiences"
+        },
+        "mode": {
+          "enum": ["content", "tool", "assistant"],
+          "description": "How the feature runs in a web app. content: a page to read, copy or print (level 1). tool: a form that works with no AI (level 2). assistant: writing or judgment that runs the skill through the Claude API (level 3)."
+        },
+        "prompt": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600,
+          "description": "A ready prompt a person can copy into Claude with the skill installed. It may hold {input_id} placeholders. This is what makes every feature reachable at level 1."
+        },
+        "inputs": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/input" },
+          "description": "The form the app shows before it runs the feature"
+        },
+        "references": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 },
+          "description": "Skill files this feature reads or shows, as paths in the repo. Each must exist, and must be in the install zip."
+        },
+        "output": {
+          "type": "object",
+          "required": ["type", "formats"],
+          "properties": {
+            "type": { "enum": ["answer", "document", "checklist", "list", "table", "score"] },
+            "formats": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": { "enum": ["copy", "print", "download"] }
+            }
+          },
+          "additionalProperties": false,
+          "description": "What comes back and how it can leave the app"
+        },
+        "risk": {
+          "enum": ["low", "medium", "high"],
+          "description": "How much harm a wrong answer could do. A high-risk assistant feature needs a named reviewer."
+        },
+        "review": {
+          "type": "object",
+          "required": ["role"],
+          "properties": {
+            "role": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Who must sign off before the assistant is turned on (for example: employment counsel)"
+            },
+            "signed_by": { "type": "string", "minLength": 1 },
+            "signed_on": { "type": "string", "format": "date" }
+          },
+          "additionalProperties": false
+        },
+        "evals": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 },
+          "description": "Test files that cover this feature, as paths in the repo. A #case-id may follow the path."
+        },
+        "status": {
+          "enum": ["planned", "built", "verified"],
+          "description": "planned: not working in the app yet. built: works in the app. verified: works and has passed its tests and any review."
+        }
+      },
+      "additionalProperties": false
+    },
+    "input": {
+      "type": "object",
+      "required": ["id", "label", "type"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "patternHint": "lowercase letters, digits and underscores, starting with a letter"
+        },
+        "label": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "type": { "enum": ["text", "longtext", "number", "date", "yesno", "choice", "multichoice"] },
+        "required": { "type": "boolean" },
+        "personal": {
+          "type": "boolean",
+          "description": "True when the answer can identify a person. The app then shows its privacy tips and keeps the answer on the device unless the person runs the assistant."
+        },
+        "options": {
+          "type": "array",
+          "minItems": 2,
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 },
+          "description": "Choices, for the choice and multichoice types"
+        },
+        "help": { "type": "string", "maxLength": 200 }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": { "properties": { "type": { "enum": ["choice", "multichoice"] } }, "required": ["type"] },
+          "then": { "required": ["options"] }
+        }
+      ]
+    }
+  }
+}

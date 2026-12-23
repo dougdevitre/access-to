@@ -11,9 +11,14 @@ name: Ecosystem Drift
 #     block, 911 and 988 in its own text, a location check, a language rule,
 #     a Missouri label on every Missouri-area-code number?
 #     (crisis-conformance.sh; phrases in .github/config/crisis-conformance.json)
+#   - does any public repo name a Claude model that is not in the shared
+#     setting, and is a shared model near its end date?
+#     (model-conformance.sh; setting in .github/config/models.json. Private
+#     repos are never downloaded for this one, with or without the token
+#     below: the report goes into a public issue.)
 # It keeps ONE issue, "Ecosystem drift (monthly check)", open while anything is
 # drifted, stale, incomplete or non-conforming (listing the fix for each) and
-# closes it once clean; all three reports go into that issue.
+# closes it once clean; all four reports go into that issue.
 # It does not run on pull requests: its result depends on other repos.
 #
 # Token. GITHUB_TOKEN can read the public repos but not the private ones
@@ -86,16 +91,27 @@ jobs:
           .github/scripts/crisis-conformance.sh --report "$RUNNER_TEMP/crisis.md"
           echo "rc=$?" >> "$GITHUB_OUTPUT"
 
+      - name: Scan every public repo for Claude model names
+        id: models
+        env:
+          GH_TOKEN: ${{ secrets.ECOSYSTEM_READ_TOKEN || github.token }}
+        run: |
+          set +e
+          .github/scripts/model-conformance.sh --report "$RUNNER_TEMP/models.md"
+          echo "rc=$?" >> "$GITHUB_OUTPUT"
+
       - name: Open, update or close the tracking issue
         env:
           GH_TOKEN: ${{ github.token }}
           RC: ${{ steps.drift.outputs.rc }}
           ZIP_RC: ${{ steps.zip.outputs.rc }}
           CRISIS_RC: ${{ steps.crisis.outputs.rc }}
+          MODEL_RC: ${{ steps.models.outputs.rc }}
         run: |
           REPORT="$RUNNER_TEMP/drift.md"
           ZIP_REPORT="$RUNNER_TEMP/zip.md"
           CRISIS_REPORT="$RUNNER_TEMP/crisis.md"
+          MODEL_REPORT="$RUNNER_TEMP/models.md"
           if [ ! -s "$REPORT" ]; then
             echo "::error::The drift check stopped before writing its report (exit $RC); see the step above."
             exit 1
@@ -108,12 +124,16 @@ jobs:
             echo "::error::The crisis conformance scan stopped before writing its report (exit $CRISIS_RC); see the step above."
             exit 1
           fi
+          if [ ! -s "$MODEL_REPORT" ]; then
+            echo "::error::The model name scan stopped before writing its report (exit $MODEL_RC); see the step above."
+            exit 1
+          fi
           # Each report opens with <!-- <check> findings=N errors=N skipped=N -->;
-          # the issue is one body with all three, counted together.
+          # the issue is one body with all four, counted together.
           count() { sed -nE "s/.*$1=([0-9]+).*/\1/p" <<<"$(head -1 "$2")"; }
-          FINDINGS=$(( $(count findings "$REPORT") + $(count findings "$ZIP_REPORT") + $(count findings "$CRISIS_REPORT") ))
-          ERRORS=$(( $(count errors "$REPORT") + $(count errors "$ZIP_REPORT") + $(count errors "$CRISIS_REPORT") ))
-          for EXTRA in "$ZIP_REPORT" "$CRISIS_REPORT"; do
+          FINDINGS=$(( $(count findings "$REPORT") + $(count findings "$ZIP_REPORT") + $(count findings "$CRISIS_REPORT") + $(count findings "$MODEL_REPORT") ))
+          ERRORS=$(( $(count errors "$REPORT") + $(count errors "$ZIP_REPORT") + $(count errors "$CRISIS_REPORT") + $(count errors "$MODEL_REPORT") ))
+          for EXTRA in "$ZIP_REPORT" "$CRISIS_REPORT" "$MODEL_REPORT"; do
             printf '\n' >> "$REPORT"
             tail -n +2 "$EXTRA" >> "$REPORT"
           done
@@ -137,4 +157,5 @@ jobs:
           fi
 
           # The run itself stays red while anything is drifted, stale, incomplete, non-conforming or unreadable.
+          if [ "$MODEL_RC" -ne 0 ]; then exit 1; fi
           if [ "$RC" -ne 0 ] || [ "$ZIP_RC" -ne 0 ] || [ "$CRISIS_RC" -ne 0 ]; then exit 1; fi

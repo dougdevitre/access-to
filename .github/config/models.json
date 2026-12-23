@@ -1,0 +1,37 @@
+{
+  "$comment": "The shared Claude model setting for every Access To app and service, read by .github/scripts/model-conformance.sh. roles: one model per job. An app copies the id for the job it does, and the monthly scan reports any repo that names a different one. retires_no_sooner_than is the 'Not sooner than' date on Anthropic's model deprecations page (source); from warn_days before it the scan reports the model, so a replacement is chosen and tested before requests start to fail. families: the family names the scan looks for after 'claude-'. ignore_paths: shell patterns for repo paths the scan skips ('*' also matches '/'). exceptions: a repo that names another model on purpose, each with a reason; path is optional and is a shell pattern too. To change a shared model: run each app's tests and evaluation sets on the new model first, then change it here, then open a pull request in every repo the next scan lists. Guide: docs/shared-models.md.",
+  "updated": "2026-12-23",
+  "source": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+  "roles": {
+    "answers": {
+      "model": "claude-sonnet-5-6",
+      "use": "Answers a person reads",
+      "retires_no_sooner_than": "2027-12-21"
+    },
+    "checks": {
+      "model": "claude-haiku-5-5",
+      "use": "Sorting a request, and safety checks",
+      "retires_no_sooner_than": "2027-10-07"
+    }
+  },
+  "warn_days": 90,
+  "families": ["opus", "sonnet", "haiku", "fable", "mythos"],
+  "ignore_paths": [
+    "CHANGELOG.md",
+    "*/CHANGELOG.md",
+    "package-lock.json",
+    "*/package-lock.json",
+    "pnpm-lock.yaml",
+    "*/pnpm-lock.yaml",
+    "yarn.lock",
+    "*/yarn.lock"
+  ],
+  "exceptions": [
+    {
+      "repo": "access-for-seniors",
+      "path": "tests/content-checks.sh",
+      "model": "claude-sonnet-4-20250514",
+      "reason": "The test names the retired model to check that no file still uses it."
+    }
+  ]
+}

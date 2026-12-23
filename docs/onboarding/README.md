@@ -26,6 +26,7 @@ flowchart TD
 | A leader at a school, agency or nonprofit | [Run a small pilot](run-a-pilot.md) | Test a tool safely before anyone depends on it |
 | A developer, writer or subject expert | [Contribute](contribute.md) | Make a change in the right repo and send it in |
 | A maintainer | [Run the hub](run-the-hub.md) | Add a project and handle the regular checks |
+| A maintainer planning a web app for a skill | [Feature lists](../feature-lists.md) | List a skill's features once and check the skill, its install zip and its app against the list |
 
 ## How the pieces fit
 

@@ -74,8 +74,10 @@ jobs:
             echo "::warning::$SKILL_FILE is $SIZE bytes — consider splitting into modules"
           fi
 
-          # Validate pillar value
-          VALID_PILLARS="hub housing jobs health business services education safety"
+          # Validate pillar value. This list must hold every pillar in
+          # .github/config/repos.json; tests/skill-check-pillars.test.js fails
+          # when the two differ. (A calling repo cannot read the hub's config.)
+          VALID_PILLARS="business care civics community education energy food health housing hub jobs justice mobility peace safety services"
           if ! echo "$VALID_PILLARS" | grep -qw "$PILLAR"; then
             echo "::error::Invalid pillar '$PILLAR'. Must be one of: $VALID_PILLARS"
             ((ERRORS++)) || true

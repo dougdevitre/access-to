@@ -1,12 +1,12 @@
 # Copilot Instructions for Access To
 
-You are working in the **Access To** ecosystem — a collection of open-source Claude Skills that close access gaps in housing, jobs, health, education, services, safety, and business.
+You are working in the **Access To** ecosystem — a collection of open-source Claude Skills and web apps that close access gaps in housing, jobs, health, education, services, safety, business and more. The full list of pillars is in `.github/config/repos.json`.
 
 ## Architecture
 
 This is the **hub repository**. It contains:
 - A static landing site (HTML/CSS, no frameworks)
-- An admin system that manages 8 interconnected repos
+- An admin system that manages every repo listed in `.github/config/repos.json`
 - Config-driven automation (`.github/config/`, `.github/scripts/`, `.github/workflows/`)
 
 Child repos each contain a `SKILL.md` file — a structured prompt system designed to run inside Claude.ai Projects with no code.

@@ -308,22 +308,23 @@
       </div>
       <div class="explainer-step">
         <div class="step-num">1</div>
-        <h3>Clone the repo</h3>
-        <p>Download the skill from GitHub. The key file is <code>SKILL.md</code> — a structured prompt that teaches Claude a specialized workflow.</p>
-        <div class="copy-block">
-          <code tabindex="0">git clone https://github.com/dougdevitre/&lt;repo-name&gt;</code>
-          <button class="copy-btn" aria-label="Copy git clone command" onclick="copyCmd(this,'git clone https://github.com/dougdevitre/')">Copy</button>
-        </div>
+        <h3>Download the skill</h3>
+        <p>Find a project in <a href="#pillars" style="color:var(--color-accent-primary)">the list above</a> and select <strong>Install in Claude</strong>. A zip file downloads. Don&rsquo;t open or unzip it.</p>
       </div>
       <div class="explainer-step">
         <div class="step-num">2</div>
-        <h3>Upload to Claude</h3>
-        <p>Create a new Project in <a href="https://claude.ai" target="_blank" rel="noopener" style="color:var(--color-accent-primary)">Claude.ai</a> and add the <code>SKILL.md</code> file as project knowledge.</p>
+        <h3>Upload it to Claude</h3>
+        <p>In <a href="https://claude.ai" target="_blank" rel="noopener" style="color:var(--color-accent-primary)">Claude</a>, open <strong>Settings</strong>, then <strong>Capabilities</strong>, and turn on <strong>Code execution and file creation</strong>. Then open <strong>Plugins</strong>, select <strong>Add</strong>, then <strong>Upload plugin</strong>, and choose the zip.</p>
       </div>
       <div class="explainer-step">
         <div class="step-num">3</div>
         <h3>Start a conversation</h3>
-        <p>The skill guides you through its capabilities. Ask it for help — it handles the rest.</p>
+        <p>Name the skill in a new chat. Try a made-up example first:</p>
+        <div class="copy-block">
+          <code class="copy-text" tabindex="0">Use the Access to Jobs skill to help a made-up person plan a job search.</code>
+          <button class="copy-btn" aria-label="Copy the example prompt" onclick="copyCmd(this,'Use the Access to Jobs skill to help a made-up person plan a job search.')">Copy</button>
+        </div>
+        <p><a href="https://github.com/dougdevitre/access-to/blob/main/docs/onboarding/use-a-skill.md" target="_blank" rel="noopener" style="color:var(--color-accent-primary)">Read the full guide</a></p>
       </div>
     </div>
   </section>

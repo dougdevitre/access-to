@@ -1804,6 +1804,8 @@ noscript .stat-number { opacity: 1; }
   overflow-x: auto;
 }
 
+/* A sentence to copy wraps instead of scrolling out of view */
+.copy-block .copy-text { white-space: normal; overflow-wrap: anywhere; }
 .copy-btn {
   background: rgba(255,255,255,0.15);
   border: none;

@@ -236,7 +236,7 @@
       install.setAttribute('aria-describedby', 'sheet-install-help');
       links.appendChild(install);
       links.appendChild(el('p', { class: 'step-note', id: 'sheet-install-help' },
-        'Download, don’t unzip, then Claude → Customize → Skills → + → Upload a skill.'));
+        'Download, don’t unzip, then Claude → Plugins → Add → Upload plugin.'));
     }
     if (p.repo) links.appendChild(link(p.repo, 'View the source on GitHub', !p.live && !p.page && !p.install, true));
     if (p.note) links.appendChild(el('p', { class: 'step-note' }, p.note));

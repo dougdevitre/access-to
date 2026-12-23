@@ -52,23 +52,18 @@ These projects are **Claude Skills** — structured AI prompt systems that run i
 
 ```mermaid
 flowchart LR
-    A["<b>1. Clone</b><br/>Download from GitHub"] --> B["<b>2. Upload</b><br/>Add SKILL.md to<br/>Claude Project"] --> C["<b>3. Converse</b><br/>The skill guides<br/>you from there"]
+    A["<b>1. Download</b><br/>Get the zip file.<br/>Do not open it."] --> B["<b>2. Upload</b><br/>Claude, then Plugins,<br/>Add, Upload plugin"] --> C["<b>3. Converse</b><br/>The skill guides<br/>you from there"]
 
     style A fill:#2D5A7B,stroke:#2D5A7B,color:#fff
-    style B fill:#5B7A3A,stroke:#5B7A3A,color:#fff
-    style C fill:#C4785B,stroke:#C4785B,color:#fff
+    style B fill:#4F6F3A,stroke:#4F6F3A,color:#fff
+    style C fill:#8A5A44,stroke:#8A5A44,color:#fff
 ```
 
-```bash
-# 1. Clone any project
-git clone https://github.com/dougdevitre/access-to-health.git
-# or: access-to-education, access-to-safety, access-to-housing,
-#     access-to-services, access-to-jobs, access-to-business
+1. Go to the [project list](https://dougdevitre.org/about.html#pillars). Select **Install in Claude** on a project. A zip file downloads. Do not open or unzip it.
+2. In Claude, open **Settings**, then **Capabilities**, and turn on **Code execution and file creation**. Then open **Plugins**, select **Add**, then **Upload plugin**, and choose the zip.
+3. Start a chat and name the skill. Try a made-up example first.
 
-# 2. Open Claude.ai -> Create a Project -> Upload SKILL.md as project knowledge
-
-# 3. Start a conversation — the skill guides you from there
-```
+For full steps and direct downloads, read [Use a skill](docs/onboarding/use-a-skill.md). New here? The [onboarding guides](docs/onboarding/README.md) also cover running a small pilot, contributing and running the hub.
 
 Each skill's `SKILL.md` file teaches Claude a specialized workflow — from navigating healthcare benefits to matching job seekers with WIOA programs across all 114 Missouri counties.
 
@@ -102,7 +97,7 @@ These are illustrative examples of how the tools are designed to be used. They a
 
 > **Domestic violence advocate.** An advocate could use [access-to-safety](https://github.com/dougdevitre/access-to-safety) to prepare for a safety-planning conversation: local shelter contacts, protective order steps, and a technology safety checklist to go through with the client.
 
-Each scenario follows the same pattern: clone the repo, upload `SKILL.md` to a Claude Project, and start a conversation. Claude brings structured domain guidance; you bring the context and professional judgment. When working with client information, use de-identified details: no names, addresses, or case numbers.
+Each scenario follows the same pattern: download the skill's zip file, upload it to Claude, and start a conversation. Claude brings structured domain guidance; you bring the context and professional judgment. When working with client information, use de-identified details: no names, addresses, or case numbers.
 
 **Used one of these tools in your work?** [Tell us what worked and what didn't](mailto:dougdevitre@gmail.com?subject=My%20Access%20To%20experience). We publish a story only with your written permission, and we can attribute it by role alone. Please leave out anything that could identify a client.
 
@@ -314,7 +309,7 @@ flowchart TB
 <details>
 <summary><strong>Do I need to know how to code?</strong></summary>
 <br>
-No. These are Claude Skills — structured prompts that run inside <a href="https://claude.ai">Claude.ai</a>. You clone a repo, upload the <code>SKILL.md</code> file to a Claude Project, and start a conversation. No programming required.
+No. These are Claude Skills — structured prompts that run inside <a href="https://claude.ai">Claude.ai</a>. You download a zip file, upload it to Claude, and start a conversation. No programming required.
 </details>
 
 <details>

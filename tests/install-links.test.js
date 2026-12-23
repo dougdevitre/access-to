@@ -67,7 +67,7 @@ describe('Install in Claude', () => {
       // The how-to line is tied to the link.
       const help = about(`#${a.attr('aria-describedby')}`);
       expect(help.length).toBe(1);
-      expect(help.text()).toContain('Download, don’t unzip, then Claude → Customize → Skills → + → Upload a skill');
+      expect(help.text()).toContain('Download, don’t unzip, then Claude → Plugins → Add → Upload plugin');
       expect(help.find('a[href="https://support.claude.com/en/articles/12512180-use-skills-in-claude"]').attr('rel')).toContain('noopener');
     });
 
@@ -95,7 +95,7 @@ describe('Install in Claude', () => {
       const js = read('app.js');
       expect(js).toMatch(/if \(p\.install\)/);
       expect(js).toContain("'Install in Claude: ' + p.title");
-      expect(js).toContain('Upload a skill');
+      expect(js).toContain('Upload plugin');
     });
   });
 

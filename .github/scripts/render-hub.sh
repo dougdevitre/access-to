@@ -82,7 +82,7 @@ jq -r --slurpfile icons "$ICONS_FILE" --arg install_help "$INSTALL_HELP_URL" "
          else \$repo_url + \"/releases/download/skill-latest/\" + .install_zip end) as \$zip
         | \"      <div class=\\\"install\\\"><a href=\\\"\" + (\$zip | @html) + \"\\\" class=\\\"install-link\\\" aria-label=\\\"Install in Claude: \" + (\$title | @html) + \" skill (downloads a zip file)\\\" aria-describedby=\\\"install-help-\" + .name + \"\\\">\"
           + \"<svg class=\\\"install-icon\\\" viewBox=\\\"0 0 24 24\\\" fill=\\\"none\\\" stroke=\\\"currentColor\\\" stroke-width=\\\"2\\\" stroke-linecap=\\\"round\\\" stroke-linejoin=\\\"round\\\" aria-hidden=\\\"true\\\"><path d=\\\"M12 3v12\\\"/><path d=\\\"m7 10 5 5 5-5\\\"/><path d=\\\"M5 21h14\\\"/></svg> Install in Claude</a>\"
-          + \"<p class=\\\"install-help\\\" id=\\\"install-help-\" + .name + \"\\\">Download, don&rsquo;t unzip, then Claude &rarr; Customize &rarr; Skills &rarr; + &rarr; Upload a skill. \"
+          + \"<p class=\\\"install-help\\\" id=\\\"install-help-\" + .name + \"\\\">Download, don&rsquo;t unzip, then Claude &rarr; Plugins &rarr; Add &rarr; Upload plugin. \"
           + \"<a href=\\\"\" + \$install_help + \"\\\" target=\\\"_blank\\\" rel=\\\"noopener\\\" aria-label=\\\"How to use skills in Claude (opens in a new tab)\\\">How to use skills</a></p></div>\"
       else \"\" end
     ) as \$install

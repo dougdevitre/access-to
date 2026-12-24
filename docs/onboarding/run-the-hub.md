@@ -80,7 +80,7 @@ npm ci && npx jest --ci
 | Every pull request | Tests. Config and link checks when those files change | Do not merge until they pass |
 | Every day, 09:00 | Project board sync | Nothing, unless it fails |
 | Monday, 08:00 | Health check | Read the report |
-| Day 3 of the month | Drift, install zip and crisis checks | Work through the issue it opens |
+| Day 3 of the month | Drift, install zip, crisis and model name checks | Work through the issue it opens |
 | Day 5 of the month | Link check | Fix each broken link |
 
 ## When the monthly check finds something
@@ -91,8 +91,10 @@ flowchart TD
     K -->|"Disclaimer is out of date"| A["Run sync-disclaimer.sh<br/>for that repo"]
     K -->|"Install zip is old or not complete"| B["Fix the files, then run<br/>skill-package.yml in that repo"]
     K -->|"911, 988 or location check is missing"| C["<b>Do this first</b><br/>Fix that repo's SKILL.md"]
+    K -->|"A repo names a different Claude model"| D["Use the shared model,<br/>or add an exception with a reason"]
     A --> P["Pull request in the project repo"]
     C --> P
+    D --> P
     B --> R["Run the check again"]
     P --> R
     R --> Z["The issue closes when<br/>nothing is left"]
@@ -102,10 +104,13 @@ flowchart TD
     style A fill:#2D5A7B,stroke:#1A1A1A,color:#fff
     style B fill:#2D5A7B,stroke:#1A1A1A,color:#fff
     style C fill:#8A3A2E,stroke:#1A1A1A,color:#fff
+    style D fill:#2D5A7B,stroke:#1A1A1A,color:#fff
     style P fill:#3E4C6B,stroke:#1A1A1A,color:#fff
     style R fill:#3E4C6B,stroke:#1A1A1A,color:#fff
     style Z fill:#4F6F3A,stroke:#1A1A1A,color:#fff
 ```
+
+The model name check has its own guide: [Shared Claude models](../shared-models.md).
 
 ## Keep it safe
 

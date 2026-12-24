@@ -4,8 +4,8 @@
  * and sync-repos tests need no network.
  *
  * It serves the GitHub REST endpoints ecosystem-drift.sh reads (repo, git
- * trees, git blobs, commits by path, a commit by ref, a release by tag), from
- * fixture directories under $FAKE_GH_ROOT:
+ * trees, git blobs, commits by path, a commit by ref, a release by tag, an
+ * archive of the tree), from fixture directories under $FAKE_GH_ROOT:
  *
  *   <root>/<repo>/files/...   the repo's default-branch tree (real files,
  *                             directories and symlinks)
@@ -21,6 +21,10 @@
  * An asset given as a name is read from <root>/<repo>/assets/<name>; one
  * given as { "name": "<name>", "file": "<path relative to <root>/<repo>>" }
  * is read from that file. An asset with no file answers 404 on download.
+ *
+ * `tarball/<ref>` streams the whole tree as one gzipped tar with a single top
+ * folder, as GitHub does (model-conformance.sh reads repos that way). With
+ * "tarball": { "error": "<message>" } in meta.json it fails with that message.
  *
  * A repo without a fixture directory answers 404, like a private repo the
  * token cannot read. Tree and blob shas encode the fixture-relative path.
@@ -123,6 +127,10 @@ if (rest === '') {
   const full = path.join(repoDir, dec(rest.slice('releases/assets/'.length)));
   if (!fs.existsSync(full)) fail('Not Found (HTTP 404)');
   process.stdout.write(fs.readFileSync(full));
+} else if (rest.startsWith('tarball/')) {
+  if (meta.tarball && meta.tarball.error) fail(meta.tarball.error);
+  const { execFileSync } = require('child_process');
+  process.stdout.write(execFileSync('tar', ['-czf', '-', '-C', repoDir, 'files'], { maxBuffer: 64 * 1024 * 1024 }));
 } else if (rest.startsWith('commits/')) {
   const ref = rest.slice('commits/'.length);
   const rel = (meta.releases || {})[ref];

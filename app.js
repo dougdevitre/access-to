@@ -228,7 +228,17 @@
 
     var links = $('.sheet-links', sheet);
     links.textContent = '';
-    if (p.live) links.appendChild(link(p.live, p.cta, true, true));
+    if (p.live) {
+      var live = link(p.live, p.cta, true, true);
+      links.appendChild(live);
+      // A skill that also runs as a web app: the same two buttons as its card.
+      if (p.web_app) {
+        live.setAttribute('aria-label', p.cta + ': ' + p.title + ' (opens in a new tab)');
+        live.setAttribute('aria-describedby', 'sheet-web-app-help');
+        links.appendChild(el('p', { class: 'step-note', id: 'sheet-web-app-help' },
+          'Use it in your browser. Nothing to install.'));
+      }
+    }
     if (p.page) links.appendChild(link(p.page, 'Explore ' + p.title, !p.live, false));
     if (p.install) {
       var install = link(p.install, 'Install in Claude', !p.live && !p.page, false);

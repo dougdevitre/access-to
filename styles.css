@@ -679,6 +679,39 @@ header {
 }
 .install .install-help a { color: var(--color-text); }
 
+/* "Open the web app": a skill that also runs as a web app (a live_url on a
+   status "skill" entry in repos.json). Filled, so it reads as the quickest
+   way in; "Install in Claude" under it stays outlined. Text is --color-bg on
+   --color-text like the other dark buttons, so it keeps its contrast in both
+   themes. */
+.web-app { margin-bottom: 0.75rem; }
+.web-app-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-bg);
+  text-decoration: none;
+  padding: 0.5rem 0.75rem;
+  min-height: 44px;
+  border-radius: 6px;
+  border: 1px solid var(--color-text);
+  background: var(--color-text);
+  transition: background 0.15s;
+}
+.web-app-link:hover { background: var(--color-btn-hover); border-color: var(--color-btn-hover); }
+.web-app-icon { width: 18px; height: 18px; flex-shrink: 0; }
+.web-app-arrow { margin-left: auto; font-size: 0.8rem; }
+.web-app-help {
+  font-size: 0.78rem;
+  color: var(--color-muted);
+  margin-top: 0.35rem;
+}
+/* On a pillar page the same button sits under the hero text, with a larger help line. */
+.pillar-hero .web-app { max-width: 22rem; margin: 1.5rem 0 0; }
+.pillar-hero .web-app-help { font-size: 0.9rem; }
+
 .pillar-status {
   font-size: 0.78rem;
   color: var(--color-muted);
@@ -1732,6 +1765,9 @@ noscript .stat-number { opacity: 1; }
   .pillar-card::before { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
 
   a { color: #000; text-decoration: underline; }
+  /* Dark buttons: printers leave out backgrounds, so their light text would vanish.
+     No transition, so the page never prints part-way between the two looks. */
+  .project-card .btn-github, .web-app-link { background: none; color: #000; border: 1px solid #000; transition: none; }
   a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.8em; color: #666; }
   a[href^="#"]::after,
   a[href^="javascript"]::after,

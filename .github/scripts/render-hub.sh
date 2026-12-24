@@ -53,8 +53,19 @@ PROJECTS_JQ='
 # How to upload a skill zip in claude.ai (linked from every "Install in Claude").
 INSTALL_HELP_URL="https://support.claude.com/en/articles/12512180-use-skills-in-claude"
 
+# A skill that also runs as a web app (status "skill" with a live_url) gets a
+# second button, "Open the web app", beside "Install in Claude": on its card,
+# in the homepage sheet (through the embedded data) and in the README directory.
+# Its card keeps the link to its hub page, and its door keeps leading there,
+# because that page works without JavaScript and offers both ways in.
+# Any other project with a live_url keeps its own call to action.
+WEB_APP_LABEL="Open the web app"
+WEB_APP_HELP="Use it in your browser. Nothing to install."
+WEB_APP_JQ='((.status // "skill") == "skill" and .live_url != null)'
+
 # --- Block: project cards ---
-jq -r --slurpfile icons "$ICONS_FILE" --arg install_help "$INSTALL_HELP_URL" "
+jq -r --slurpfile icons "$ICONS_FILE" --arg install_help "$INSTALL_HELP_URL" \
+   --arg web_app_label "$WEB_APP_LABEL" --arg web_app_help "$WEB_APP_HELP" "
   ($PROJECTS_JQ) as \$projects
   | .owner as \$owner
   | {missouri:\"Missouri\", nationwide:\"Nationwide\", global:\"Global\"} as \$scopes
@@ -67,8 +78,9 @@ jq -r --slurpfile icons "$ICONS_FILE" --arg install_help "$INSTALL_HELP_URL" "
   | (\$icons[0][.icon // .pillar] // \"\") as \$svg
   | (if \$vis == \"private\" then (if \$st == \"beta\" then \"Private beta\" else \"Coming soon\" end) else \$statuses[\$st] end) as \$label
   | (\"https://github.com/\" + \$owner + \"/\" + .name) as \$repo_url
+  | ($WEB_APP_JQ) as \$has_web_app
   | (
-      if .live_url then
+      if .live_url and (\$has_web_app | not) then
         \"      <a href=\\\"\" + (.live_url | @html) + \"\\\" class=\\\"pillar-link\\\" target=\\\"_blank\\\" rel=\\\"noopener\\\">\" + ((.cta // \"Open\") | @html) + \" &#8599;</a>\"
       elif .page then
         \"      <a href=\\\"\" + (.page | @html) + \"\\\" class=\\\"pillar-link\\\">Explore projects &#8594;</a>\"
@@ -76,6 +88,13 @@ jq -r --slurpfile icons "$ICONS_FILE" --arg install_help "$INSTALL_HELP_URL" "
         \"\"
       end
     ) as \$primary
+  | (
+      if \$has_web_app then
+        \"      <div class=\\\"web-app\\\"><a href=\\\"\" + (.live_url | @html) + \"\\\" class=\\\"web-app-link\\\" target=\\\"_blank\\\" rel=\\\"noopener\\\" aria-label=\\\"\" + (\$web_app_label | @html) + \": \" + (\$title | @html) + \" (opens in a new tab)\\\" aria-describedby=\\\"web-app-help-\" + .name + \"\\\">\"
+          + \"<svg class=\\\"web-app-icon\\\" viewBox=\\\"0 0 24 24\\\" fill=\\\"none\\\" stroke=\\\"currentColor\\\" stroke-width=\\\"2\\\" stroke-linecap=\\\"round\\\" stroke-linejoin=\\\"round\\\" aria-hidden=\\\"true\\\"><rect x=\\\"3\\\" y=\\\"4\\\" width=\\\"18\\\" height=\\\"16\\\" rx=\\\"2\\\"/><path d=\\\"M3 9h18\\\"/></svg> \" + (\$web_app_label | @html) + \" <span class=\\\"web-app-arrow\\\" aria-hidden=\\\"true\\\">&#8599;</span></a>\"
+          + \"<p class=\\\"web-app-help\\\" id=\\\"web-app-help-\" + .name + \"\\\">\" + (\$web_app_help | @html) + \"</p></div>\"
+      else \"\" end
+    ) as \$web_app
   | (
       if .install_zip and \$vis == \"public\" then
         (if (.install_zip | startswith(\"https://\")) then .install_zip
@@ -100,6 +119,7 @@ jq -r --slurpfile icons "$ICONS_FILE" --arg install_help "$INSTALL_HELP_URL" "
       \"      <p class=\\\"pillar-desc\\\">\" + (.description | @html) + \"</p>\",
       \"      <div class=\\\"tag-row\\\">\" + (if \$vis == \"private\" and \$st == \"beta\" then \"\" else \"<span class=\\\"tag\\\">\" + \$types[\$st] + \"</span>\" end) + \"<span class=\\\"tag\\\">\" + (\$scopes[.scope] // .scope) + \"</span>\" + (if \$st == \"skill\" and \$vis == \"public\" then \"<span class=\\\"tag tag-time\\\">5 min setup</span>\" else \"\" end) + \"</div>\",
       \$primary,
+      \$web_app,
       \$install,
       \$repo,
       \"      <span class=\\\"pillar-status\\\">\" + \$label + \"</span>\",
@@ -205,7 +225,7 @@ jq -r "$README_JQ_DEFS"'
     "|:--------|:-------|:------|:-------------|:-------|",
     ($p[]
       | ((if is_public then "[" + .name + "](" + repo_url($owner) + ")" else .name end)
-         + (if .live_url then " · [live ↗](" + .live_url + ")" else "" end)) as $proj
+         + (if .live_url then " · [" + (if '"$WEB_APP_JQ"' then "web app" else "live" end) + " ↗](" + .live_url + ")" else "" end)) as $proj
       | "| " + $proj + " | " + pillar_name + " | " + ($scopes[.scope] // .scope) + " | " + (.description | md_cell)
         + " | ![" + badge_label + "](https://img.shields.io/badge/-" + (badge_label | shield_text) + "-" + badge_color + "?style=flat-square)"
         + (if (is_public | not) and status_key == "beta" then " Invite-only for now." else "" end) + " |")
@@ -229,7 +249,8 @@ jq -r --slurpfile icons "$ICONS_FILE" "
   | \$projects[]
   | (.visibility // \"public\") as \$vis
   | (.title // .name) as \$title
-  | (if .live_url then .live_url
+  | (if ($WEB_APP_JQ) and .page then .page
+     elif .live_url then .live_url
      elif .page then .page
      elif \$vis == \"public\" then \"https://github.com/\" + \$owner + \"/\" + .name
      else \"about.html#pillars\" end) as \$href
@@ -248,7 +269,8 @@ jq -r --slurpfile icons "$ICONS_FILE" "
 CLIPS_JSON="$("$SCRIPT_DIR/narration-clips.sh" "$ROOT/.github/config")"
 {
   printf '  <script type="application/json" id="app-data">'
-  jq -c --slurpfile icons "$ICONS_FILE" --slurpfile journey "$JOURNEY_FILE" --argjson clips "$CLIPS_JSON" "
+  jq -c --slurpfile icons "$ICONS_FILE" --slurpfile journey "$JOURNEY_FILE" --argjson clips "$CLIPS_JSON" \
+     --arg web_app_label "$WEB_APP_LABEL" "
     ($PROJECTS_JQ) as \$projects
     | .owner as \$owner
     | (\$projects | map(.name)) as \$listed
@@ -272,7 +294,8 @@ CLIPS_JSON="$("$SCRIPT_DIR/narration-clips.sh" "$ROOT/.github/config")"
                      elif .status == \"beta\" then \"Invite-only for now. The source opens when it is ready for public use.\"
                      else \"The source opens when it is ready for public use.\" end),
               live: (.live_url // null),
-              cta: (.cta // \"Open the app\"),
+              web_app: ($WEB_APP_JQ),
+              cta: (if ($WEB_APP_JQ) then \$web_app_label else (.cta // \"Open the app\") end),
               page: (.page // null),
               repo: (if \$vis == \"public\" then \"https://github.com/\" + \$owner + \"/\" + .name else null end),
               install: (if .install_zip and \$vis == \"public\" then

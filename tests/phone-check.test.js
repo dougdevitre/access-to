@@ -162,6 +162,7 @@ describe('Phone check', () => {
       ['.pillar-hero .breadcrumb a', 'min-height'], ['.pillar-hero .breadcrumb a', 'min-width'],
       ['.project-card h3 a', 'min-height'],
       ['.project-card .btn-github', 'min-height'],
+      ['.web-app-link', 'min-height'],
       ['.footer-col ul li a', 'min-height'],
       ['.footer-brand .footer-social a', 'min-height'],
     ])('%s %s', (selector, prop) => {

@@ -65,6 +65,8 @@ flowchart LR
 
 For full steps and direct downloads, read [Use a skill](docs/onboarding/use-a-skill.md). New here? The [onboarding guides](docs/onboarding/README.md) also cover running a small pilot, contributing and running the hub.
 
+Some skills also have a web app. It opens in a browser, and there is nothing to install. Look for a "web app" link in the [Project Directory](#project-directory).
+
 Each skill's `SKILL.md` file teaches Claude a specialized workflow — from navigating healthcare benefits to matching job seekers with WIOA programs across all 114 Missouri counties.
 
 > **Want to see it in action?** A short video walkthrough is coming soon. [Watch this space](https://dougdevitre.org) or [subscribe for updates](mailto:dougdevitre@gmail.com?subject=Access%20To%20Updates).
@@ -208,13 +210,13 @@ flowchart LR
 | [access-to-housing](https://github.com/dougdevitre/access-to-housing) | Housing | Nationwide | PropTech intelligence, market analysis, Fair Housing compliance | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
 | [access-to-jobs](https://github.com/dougdevitre/access-to-jobs) | Jobs | Missouri | WIOA navigation, job matching across 114 Missouri counties | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
 | [access-to-health](https://github.com/dougdevitre/access-to-health) | Health | Nationwide | Healthcare navigation, benefits enrollment, Medicaid/Medicare | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
-| [access-to-business](https://github.com/dougdevitre/access-to-business) | Business | Missouri | Startup guide, entrepreneur support, business launch | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
+| [access-to-business](https://github.com/dougdevitre/access-to-business) · [web app ↗](https://business.dougdevitre.org) | Business | Missouri | Startup guide, entrepreneur support, business launch | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
 | [access-to-services](https://github.com/dougdevitre/access-to-services) | Services | Nationwide | Social services navigation, benefits matching, workforce dev | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
 | [access-to-education](https://github.com/dougdevitre/access-to-education) | Education | Missouri | Standards alignment, lesson planning, teacher growth for Missouri K-12 | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
 | [access-to-safety](https://github.com/dougdevitre/access-to-safety) | Safety | Nationwide | Safety planning, risk assessment, protective orders, crisis resources | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
 | [access-to-peace](https://github.com/dougdevitre/access-to-peace) | Peace | Nationwide | Trauma-informed conflict resolution, mediation, co-parenting de-escalation, and restorative practice navigation | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
 | access-to-energy | Energy | Missouri | Energy as civic duty: routes residents to conservation, production, and utility-assistance programs across all 114 Missouri counties | ![Coming soon](https://img.shields.io/badge/-Coming_soon-6B6B6B?style=flat-square) |
-| [access-for-seniors](https://github.com/dougdevitre/access-for-seniors) | Care | Nationwide | Senior connection and aging-services navigation: early isolation detection, family connection, and benefits routing | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
+| [access-for-seniors](https://github.com/dougdevitre/access-for-seniors) · [web app ↗](https://seniors.dougdevitre.org) | Care | Nationwide | Senior connection and aging-services navigation: early isolation detection, family connection, and benefits routing | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
 | [access-to-experts](https://github.com/dougdevitre/access-to-experts) | Business | Global | Helps experts write, validate and peer-review playbooks that package their methodology as guided steps | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
 | [access-to-hr](https://github.com/dougdevitre/access-to-hr) | Jobs | Nationwide | Human resources navigation: employment rights, workplace protections, and HR process guidance | ![In design](https://img.shields.io/badge/-In_design-6B6B6B?style=flat-square) |
 <!-- END GENERATED:directory -->

@@ -5,7 +5,7 @@ Keep a skill and its web app the same. One file in the skill's repo names every 
 > [!IMPORTANT]
 > **Educational information only.** Access To is not legal, medical, mental health, financial or safety advice, and using it creates no professional relationship. **In danger now? Call 911. For crisis support, call or text 988.** Confirm anything important with the official source or a licensed professional. Read the full [disclaimer](../DISCLAIMER.md).
 
-Web apps for the skills are planned. The list and the check come first, so each app can be built from the list.
+The first web apps for the skills are online, and more are planned. For a new app, the list and the check come first, so the app can be built from the list.
 
 ## What gets checked
 

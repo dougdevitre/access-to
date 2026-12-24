@@ -72,6 +72,7 @@ npm ci && npx jest --ci
 - Scope is `missouri`, `nationwide` or `global`.
 - A new pillar goes in `repos.schema.json`, `validate-config.sh`, `labels.json` and `icons.json`.
 - For a private repo, set `visibility` to `private`. The site then hides its repo link.
+- When a skill's web app is online, add its address as `live_url`. Its card then shows **Open the web app** next to **Install in Claude**. Then add the same button and a project card to the skill's own page on the hub. Copy them from `seniors.html`. The tests fail until you do.
 
 ## The regular checks
 

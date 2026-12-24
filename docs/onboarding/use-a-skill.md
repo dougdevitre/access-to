@@ -53,7 +53,7 @@ Do you still see **Customize** in the sidebar? Select **Customize**, then **Skil
 | [Seniors](https://github.com/dougdevitre/access-for-seniors/releases/download/skill-latest/access-for-seniors.zip) | Connection and services for older adults |
 | [Services](https://github.com/dougdevitre/access-to-services/releases/download/skill-latest/access-to-services.zip) | Benefits and community programs |
 
-Some projects are not skills. They open in a browser. The [project directory](../../README.md#project-directory) shows which is which.
+Some skills also have a web app. It opens in a browser, and you do not need Claude to use it. Some projects are not skills at all. They open in a browser too. The [project directory](../../README.md#project-directory) shows which is which: look for a "web app" or "live" link.
 
 ## Stay safe
 

@@ -162,6 +162,7 @@ describe('Phone check', () => {
       ['.pillar-hero .breadcrumb a', 'min-height'], ['.pillar-hero .breadcrumb a', 'min-width'],
       ['.project-card h3 a', 'min-height'],
       ['.project-card .btn-github', 'min-height'],
+      ['.web-app-link', 'min-height'],
       ['.footer-col ul li a', 'min-height'],
       ['.footer-brand .footer-social a', 'min-height'],
     ])('%s %s', (selector, prop) => {
@@ -205,6 +206,16 @@ describe('Phone check', () => {
     test('the scrolling clone command can be reached by keyboard', () => {
       const $ = cheerio.load(read('about.html'));
       expect($('.copy-block code').attr('tabindex')).toBe('0');
+    });
+
+    test.each(PILLAR_PAGES)('%s: a project card button with an aria-label keeps its visible words in that name', (page) => {
+      const $ = cheerio.load(read(page));
+      $('.project-card .project-actions a[aria-label]').each((_, a) => {
+        const copy = $(a).clone();
+        copy.find('svg, [aria-hidden="true"]').remove();
+        const visible = copy.text().replace(/\s+/g, ' ').trim();
+        expect($(a).attr('aria-label')).toContain(visible);
+      });
     });
 
     test('the homepage name link is named by its visible text (label in name)', () => {

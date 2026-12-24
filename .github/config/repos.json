@@ -113,6 +113,7 @@
       "title": "Access to Business",
       "status": "skill",
       "visibility": "public",
+      "live_url": "https://business.dougdevitre.org",
       "install_zip": "access-to-business.zip",
       "page": "business.html"
     },
@@ -326,6 +327,7 @@
       "role": "tool",
       "status": "skill",
       "visibility": "public",
+      "live_url": "https://seniors.dougdevitre.org",
       "install_zip": "access-for-seniors.zip",
       "page": "seniors.html",
       "connects_to": ["access-to-care", "access-to-services"],

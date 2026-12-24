@@ -207,6 +207,16 @@ describe('Phone check', () => {
       expect($('.copy-block code').attr('tabindex')).toBe('0');
     });
 
+    test.each(PILLAR_PAGES)('%s: a project card button with an aria-label keeps its visible words in that name', (page) => {
+      const $ = cheerio.load(read(page));
+      $('.project-card .project-actions a[aria-label]').each((_, a) => {
+        const copy = $(a).clone();
+        copy.find('svg, [aria-hidden="true"]').remove();
+        const visible = copy.text().replace(/\s+/g, ' ').trim();
+        expect($(a).attr('aria-label')).toContain(visible);
+      });
+    });
+
     test('the homepage name link is named by its visible text (label in name)', () => {
       const $ = cheerio.load(read('index.html'));
       const a = $('a.bar-name');

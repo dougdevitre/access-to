@@ -67,12 +67,10 @@ Do NOT use pillar colors for body text or large background fills.
 | Body | DM Sans | 400, 500, 700 | `--at-font-body` |
 | Code | SFMono-Regular | 400 | `--at-font-mono` |
 
-Load fonts with preconnect for performance:
+The fonts are served from this site, never from Google: a request to Google would give it the visitor's internet (IP) address. `design-tokens.css` loads them for you. To load only the fonts, copy the `fonts/` folder, with its two license files, into your project:
 
 ```html
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fonts/fonts.css">
 ```
 
 ## Components

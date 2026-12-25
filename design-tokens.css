@@ -11,8 +11,8 @@
    Or copy into your project.
    ══════════════════════════════════════════════ */
 
-/* ── Fonts ── */
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=DM+Serif+Display&display=swap');
+/* ── Fonts ── (served from this site, not Google; copying this file? copy fonts/ too) */
+@import url('fonts/fonts.css');
 
 :root {
   /* ── Typography ── */

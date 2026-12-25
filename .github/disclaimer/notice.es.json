@@ -1,0 +1,31 @@
+{
+  "$comment": "The short notice (readme-notice.md) in Spanish, for the Spanish pages of Access To web apps. The one source: apps copy it, nobody rewords it. {{TITLE}} is the app's name. 'english' is the exact English each line translates; tests/disclaimer.test.js fails when the English notice changes, so the Spanish is updated and reviewed again. While either value in 'reviewed' is false, an app shows 'unreviewedNote' beside the notice. A reviewer's name and date go in the pull request, not here.",
+  "language": "es",
+  "reviewed": {
+    "spanishSpeaker": false,
+    "attorney": false
+  },
+  "lines": [
+    {
+      "id": "lead",
+      "english": "Educational information only.",
+      "text": "Solo información educativa."
+    },
+    {
+      "id": "body",
+      "english": "{{TITLE}} is not legal, medical, mental health, financial or safety advice, and using it creates no professional relationship.",
+      "text": "{{TITLE}} no ofrece asesoramiento legal, médico, de salud mental, financiero ni de seguridad, y usarlo no crea ninguna relación profesional."
+    },
+    {
+      "id": "safety",
+      "english": "In danger now? Call 911. For crisis support, call or text 988.",
+      "text": "¿Está en peligro ahora? Llame al 911. Para apoyo en crisis, llame o envíe un texto al 988."
+    },
+    {
+      "id": "confirm",
+      "english": "Confirm anything important with the official source or a licensed professional.",
+      "text": "Confirme todo lo importante con la fuente oficial o con un profesional con licencia."
+    }
+  ],
+  "unreviewedNote": "Esta traducción al español todavía no ha sido revisada por un traductor profesional. Los números de teléfono son los mismos que en la versión en inglés."
+}

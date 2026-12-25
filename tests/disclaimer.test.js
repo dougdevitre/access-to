@@ -19,6 +19,35 @@ const read = (f) => fs.readFileSync(path.join(ROOT, f), 'utf-8');
 const run = (args) => spawnSync(SCRIPT, args, { encoding: 'utf-8' });
 
 describe('Shared disclaimer', () => {
+  describe('Spanish notice', () => {
+    const es = JSON.parse(read('.github/disclaimer/notice.es.json'));
+    const plain = (t) => t.replace(/\*\*/g, '').replace(/^> ?/gm, '').replace(/\s+/g, ' ');
+
+    test('translates every line of the current English notice, in order', () => {
+      // If this fails, the English notice changed. Update the Spanish, set both "reviewed" values
+      // to false, and have it reviewed again.
+      const english = plain(read('.github/disclaimer/readme-notice.md'));
+      expect(es.lines.map((l) => l.id)).toEqual(['lead', 'body', 'safety', 'confirm']);
+      expect(english).toContain(es.lines.map((l) => l.english).join(' '));
+    });
+
+    test('keeps the same phone numbers and the app name', () => {
+      es.lines.forEach((l) => {
+        expect(l.text.match(/\d+/g)).toEqual(l.english.match(/\d+/g));
+        expect(l.text.includes('{{TITLE}}')).toBe(l.english.includes('{{TITLE}}'));
+        expect(l.text).not.toBe(l.english);
+      });
+      expect(es.lines.find((l) => l.id === 'safety').text).toMatch(/911.*988/);
+    });
+
+    test('says whether it was reviewed, and has the line to show until then', () => {
+      expect(es.language).toBe('es');
+      expect(Object.keys(es.reviewed)).toEqual(['spanishSpeaker', 'attorney']);
+      Object.values(es.reviewed).forEach((v) => expect(typeof v).toBe('boolean'));
+      expect(es.unreviewedNote).toMatch(/no ha sido revisada/);
+    });
+  });
+
   describe('wording', () => {
     const full = read('.github/disclaimer/DISCLAIMER.md');
     const readme = read('.github/disclaimer/readme-notice.md');

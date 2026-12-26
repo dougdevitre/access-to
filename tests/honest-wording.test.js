@@ -67,6 +67,16 @@ describe('project descriptions', () => {
   });
 });
 
+describe('donate box', () => {
+  const withBox = pages.filter((f) => read(f).includes('venmo.com'));
+
+  test.each(withBox)('%s says what gifts pay for, with no promise that is not kept', (page) => {
+    const box = text(page, '.donate-banner');
+    expect(box).toContain('Gifts pay for development time and running costs');
+    expect(box).not.toMatch(/100%|overhead|every dollar|receipt/i);
+  });
+});
+
 describe('email sign-up', () => {
   const html = read('about.html');
 

@@ -309,7 +309,8 @@ CLIPS_JSON="$("$SCRIPT_DIR/narration-clips.sh" "$ROOT/.github/config")"
               connects: [ (.connects_to // [])[] | select(. as \$c | \$listed | index(\$c)) ]
             } ],
         journey: (\$journey[0] | del(._readme, .adoption)),
-        clips: (\$clips | map({key: .id, value: .text}) | from_entries)
+        clips: (\$clips | map({key: .id, value: .text}) | from_entries),
+        clip_shas: (\$clips | map({key: .id, value: .sha}) | from_entries)
       }
   " "$REPOS_FILE" | sed 's#</#<\\/#g'
   printf '</script>\n'

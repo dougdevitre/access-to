@@ -1793,24 +1793,19 @@ noscript .stat-number { opacity: 1; }
   transform: translateY(0);
 }
 
-/* ── EMAIL SUCCESS STATE ── */
-.email-success {
+/* ── EMAIL SIGN-UP: NEXT STEP ── */
+.email-next {
   display: none;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  padding: 0.85rem 1.5rem;
-  background: #E8F5E8;
-  color: #2D6A2D;
-  border-radius: 8px;
-  font-weight: 600;
+  margin-top: 0.75rem;
+  padding: 0.85rem 1.25rem;
+  border-left: 3px solid var(--color-accent-primary);
+  background: var(--color-card-bg);
+  color: var(--color-text);
+  border-radius: 0 var(--radius) var(--radius) 0;
   font-size: 0.95rem;
+  text-align: left;
 }
-[data-theme="dark"] .email-success {
-  background: #1A2E1A;
-  color: #8BC48B;
-}
-.email-success.show { display: flex; }
+.email-next.show { display: block; }
 
 /* ── COPY BUTTON ── */
 .copy-block {

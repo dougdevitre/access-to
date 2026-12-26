@@ -8,7 +8,7 @@
   "properties": {
     "brand": {
       "type": "object",
-      "required": ["name", "mission", "tagline", "url", "colors", "fonts", "stats"],
+      "required": ["name", "mission", "tagline", "url", "colors", "fonts"],
       "properties": {
         "name": { "type": "string" },
         "parent": { "type": "string" },
@@ -33,13 +33,6 @@
           "properties": {
             "heading": { "type": "string" },
             "body": { "type": "string" }
-          }
-        },
-        "stats": {
-          "type": "object",
-          "description": "Configured facts only. Pillar, project, and open-source counts are derived from repos.json.",
-          "properties": {
-            "counties": { "type": "integer" }
           }
         },
         "audiences": {

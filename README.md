@@ -67,7 +67,7 @@ For full steps and direct downloads, read [Use a skill](docs/onboarding/use-a-sk
 
 Some skills also have a web app. It opens in a browser, and there is nothing to install. Look for a "web app" link in the [Project Directory](#project-directory).
 
-Each skill's `SKILL.md` file teaches Claude a specialized workflow — from navigating healthcare benefits to matching job seekers with WIOA programs across all 114 Missouri counties.
+Each skill's `SKILL.md` file teaches Claude a specialized workflow — from screening for social needs to helping Missouri job seekers learn about WIOA programs.
 
 > **Want to see it in action?** A short video walkthrough is coming soon. [Watch this space](https://dougdevitre.org) or [subscribe for updates](mailto:dougdevitre@gmail.com?subject=Access%20To%20Updates).
 
@@ -201,22 +201,22 @@ flowchart LR
 <!-- BEGIN GENERATED:directory -->
 | Project | Pillar | Scope | What it does | Status |
 |:--------|:-------|:------|:-------------|:-------|
-| [access-to-food](https://github.com/dougdevitre/access-to-food) · [live ↗](https://food.cotrackpro.com) | Food | Missouri | St. Louis food access platform: pantry map, distribution events, SNAP guidance, an AI assistant, and volunteer tools | ![Live](https://img.shields.io/badge/-Live-2E7D32?style=flat-square) |
+| [access-to-food](https://github.com/dougdevitre/access-to-food) · [live ↗](https://food.cotrackpro.com) | Food | Missouri | St. Louis food help: who to call today, how SNAP works and where to apply. The pantry map and event list are demos with sample data | ![Live](https://img.shields.io/badge/-Live-2E7D32?style=flat-square) |
 | [access-to-justice](https://github.com/dougdevitre/access-to-justice) · [live ↗](https://dougdevitre.github.io/access-to-justice/) | Justice | Missouri | Civic transparency framework for Missouri family courts: 72 governance-protected metrics, an OSCA binder, and an interactive metric catalog | ![Pre-pilot](https://img.shields.io/badge/-Pre--pilot-3E4C6B?style=flat-square) |
-| [access-to-civics](https://github.com/dougdevitre/access-to-civics) · [live ↗](https://civics.dougdevitre.org) | Civics | Nationwide | Charter: a civic education game for ages 8-14 built on the primary text of all 50 U.S. state constitutions | ![Beta](https://img.shields.io/badge/-Beta-8A5A44?style=flat-square) |
+| [access-to-civics](https://github.com/dougdevitre/access-to-civics) · [live ↗](https://civics.dougdevitre.org) | Civics | Nationwide | Charter: a civic education game for ages 8-14 built on the official text of state constitutions, with five states so far | ![Beta](https://img.shields.io/badge/-Beta-8A5A44?style=flat-square) |
 | [access-to-crew](https://github.com/dougdevitre/access-to-crew) | Community | Missouri | St. Louis civic volunteering backend that turns 311 complaints into cleanup sessions, gated by a Tier-0 volunteer-safety classifier | ![Beta](https://img.shields.io/badge/-Beta-8A5A44?style=flat-square) |
 | access-to-care | Care | Nationwide | Helps a family go from no conversation to a living care plan, designed to be readable by a 10-year-old and a senior with low vision | ![Private beta](https://img.shields.io/badge/-Private_beta-6B6B6B?style=flat-square) Invite-only for now. |
 | access-to-freedom | Mobility | Global | Calm, trauma-informed navigator for people planning to move abroad, from first thought to a concrete 12-month plan | ![Private beta](https://img.shields.io/badge/-Private_beta-6B6B6B?style=flat-square) Invite-only for now. |
-| [access-to-housing](https://github.com/dougdevitre/access-to-housing) | Housing | Nationwide | PropTech intelligence, market analysis, Fair Housing compliance | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
-| [access-to-jobs](https://github.com/dougdevitre/access-to-jobs) | Jobs | Missouri | WIOA navigation, job matching across 114 Missouri counties | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
-| [access-to-health](https://github.com/dougdevitre/access-to-health) | Health | Nationwide | Healthcare navigation, benefits enrollment, Medicaid/Medicare | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
+| [access-to-housing](https://github.com/dougdevitre/access-to-housing) | Housing | Nationwide | PropTech intelligence and market analysis, with Fair Housing guardrails | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
+| [access-to-jobs](https://github.com/dougdevitre/access-to-jobs) | Jobs | Missouri | WIOA programs, resumes and interview practice for Missouri, with local detail for St. Charles County so far | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
+| [access-to-health](https://github.com/dougdevitre/access-to-health) | Health | Nationwide | Public health toolkit: social needs screening, finding help by urgency, benefits basics and outreach | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
 | [access-to-business](https://github.com/dougdevitre/access-to-business) · [web app ↗](https://business.dougdevitre.org) | Business | Missouri | Startup guide, entrepreneur support, business launch | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
 | [access-to-services](https://github.com/dougdevitre/access-to-services) | Services | Nationwide | Social services navigation, benefits matching, workforce dev | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
 | [access-to-education](https://github.com/dougdevitre/access-to-education) | Education | Missouri | Standards alignment, lesson planning, teacher growth for Missouri K-12 | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
 | [access-to-safety](https://github.com/dougdevitre/access-to-safety) | Safety | Nationwide | Safety planning, risk assessment, protective orders, crisis resources | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
 | [access-to-peace](https://github.com/dougdevitre/access-to-peace) | Peace | Nationwide | Trauma-informed conflict resolution, mediation, co-parenting de-escalation, and restorative practice navigation | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
 | access-to-energy | Energy | Missouri | Energy as civic duty: routes residents to conservation, production, and utility-assistance programs across all 114 Missouri counties | ![Coming soon](https://img.shields.io/badge/-Coming_soon-6B6B6B?style=flat-square) |
-| [access-for-seniors](https://github.com/dougdevitre/access-for-seniors) · [web app ↗](https://seniors.dougdevitre.org) | Care | Nationwide | Senior connection and aging-services navigation: early isolation detection, family connection, and benefits routing | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
+| [access-for-seniors](https://github.com/dougdevitre/access-for-seniors) · [web app ↗](https://seniors.dougdevitre.org) | Care | Nationwide | Free website that helps find programs for older adults, plus a Claude skill for teams planning a senior-connection platform | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
 | [access-to-experts](https://github.com/dougdevitre/access-to-experts) | Business | Global | Helps experts write, validate and peer-review playbooks that package their methodology as guided steps | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
 | [access-to-hr](https://github.com/dougdevitre/access-to-hr) | Jobs | Nationwide | Human resources navigation: employment rights, workplace protections, and HR process guidance | ![In design](https://img.shields.io/badge/-In_design-6B6B6B?style=flat-square) |
 <!-- END GENERATED:directory -->
@@ -353,8 +353,8 @@ They're independent but complementary. A person navigating one access gap often 
 <!-- BEGIN GENERATED:impact -->
 | | | | |
 |:---:|:---:|:---:|:---:|
-| **15** | **18** | **15** | **114** |
-| Pillars | Projects | Open-Source Repos | MO Counties Covered |
+| **15** | **18** | **15** | **5** |
+| Pillars | Projects | Open-Source Repos | Open in a Browser |
 <!-- END GENERATED:impact -->
 
 </div>

@@ -67,13 +67,36 @@ describe('project descriptions', () => {
   });
 });
 
-describe('donate box', () => {
+describe('support box', () => {
   const withBox = pages.filter((f) => read(f).includes('venmo.com'));
 
-  test.each(withBox)('%s says what gifts pay for, with no promise that is not kept', (page) => {
+  test('is on the About page and every pillar page', () => {
+    expect(withBox.length).toBe(11);
+    expect(withBox).toContain('about.html');
+  });
+
+  test.each(withBox)('%s asks for support, not a gift or donation, with no promise that is not kept', (page) => {
     const box = text(page, '.donate-banner');
-    expect(box).toContain('Gifts pay for development time and running costs');
-    expect(box).not.toMatch(/100%|overhead|every dollar|receipt/i);
+    expect(box).toContain('Support pays for development time and running costs');
+    expect(box).not.toMatch(/100%|overhead|every dollar|receipt|donat|gift|tax/i);
+  });
+
+  test.each(withBox)('%s links to the right two accounts', (page) => {
+    const $ = cheerio.load(read(page));
+    const links = $('.donate-actions a').map((_, a) => `${$(a).text()}: ${$(a).attr('href')}`).get();
+    expect(links).toEqual(['Support on Venmo: https://venmo.com/u/dougdevitre', 'Support on Cash App: https://cash.app/$DougDevitre']);
+  });
+
+  test.each(pages)('%s has no button or link that says Donate', (page) => {
+    const $ = cheerio.load(read(page));
+    expect($('a, button').filter((_, el) => /donat/i.test($(el).text())).length).toBe(0);
+  });
+
+  test('the menu links lead to the box, and older links to #donate still do too', () => {
+    const $ = cheerio.load(read('about.html'));
+    expect($('#support .donate-actions').length).toBe(1);
+    expect($('#donate .donate-actions').length).toBe(1);
+    expect(cheerio.load(read('index.html'))('footer a[href="about.html#support"]').text()).toBe('Support development');
   });
 });
 

@@ -342,7 +342,12 @@ header {
   border-radius: 100px;
   font-weight: 700;
   font-size: 0.8rem;
+  white-space: nowrap;
   transition: background 0.2s, transform 0.2s;
+}
+/* The full words do not fit beside the other links on a small tablet. */
+@media (min-width: 601px) and (max-width: 860px) {
+  .topbar-links .nav-more { display: none; }
 }
 .topbar-links .nav-donate:hover {
   background: var(--color-btn-hover);
@@ -890,9 +895,9 @@ header {
 .donate-btn {
   display: inline-flex;
   align-items: center;
-  gap: 0.6rem;
-  background: #008CFF;
-  color: #FFFFFF;
+  justify-content: center;
+  background: #FFFFFF;
+  color: #1A1A1A;
   font-family: var(--font-body);
   font-size: 1.05rem;
   font-weight: 700;
@@ -904,12 +909,13 @@ header {
   letter-spacing: 0.01em;
 }
 .donate-btn:hover {
-  background: #0070CC;
+  background: #E8E8E8;
   transform: translateY(-2px);
-  box-shadow: 0 6px 24px rgba(0,140,255,0.35);
+  box-shadow: 0 6px 24px rgba(0,0,0,0.35);
 }
 .donate-btn:active { transform: translateY(0); }
-.donate-btn svg { width: 20px; height: 20px; }
+.donate-btn:focus-visible { outline: 3px solid #FFFFFF; outline-offset: 3px; }
+.donate-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; }
 
 .donate-subtext {
   display: block;

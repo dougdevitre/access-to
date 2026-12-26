@@ -83,7 +83,7 @@
           <svg class="icon-moon" viewBox="0 0 20 20" fill="currentColor"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"/></svg>
           <svg class="icon-sun" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" clip-rule="evenodd"/></svg>
         </button>
-        <a href="#donate" class="nav-donate" onclick="closeMobileNav()">Donate</a>
+        <a href="#support" class="nav-donate" onclick="closeMobileNav()">Support<span class="nav-more"> development</span></a>
       </nav>
     </div>
   </header>
@@ -354,16 +354,13 @@
     </div>
   </section>
 
-  <!-- DONATE CTA -->
-  <section class="donate-section reveal" id="donate">
-    <div class="donate-banner">
+  <!-- SUPPORT DEVELOPMENT (id="donate" keeps older links working) -->
+  <section class="donate-section reveal" id="support">
+    <div class="donate-banner" id="donate">
       <h2>These tools are free. Building&nbsp;them&nbsp;isn't.</h2>
-      <p>Your gift helps pay for open-source tools that help families, job seekers, educators, and advocates navigate broken systems.</p>
-      <a href="https://venmo.com/u/dougdevitre" target="_blank" rel="noopener" class="donate-btn">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.27 3c.76 1.25 1.1 2.54 1.1 4.17 0 5.19-4.43 11.93-8.03 16.63H5.72L3.13 4.08l5.76-.55 1.48 11.92c1.38-2.25 3.08-5.78 3.08-8.2 0-1.54-.26-2.6-.68-3.45L19.27 3z"/></svg>
-        Fund the Mission on Venmo
-      </a>
-      <span class="donate-subtext">Gifts pay for development time and running costs</span>
+      <p>Your support helps pay for open-source tools that help families, job seekers, educators, and advocates navigate broken systems.</p>
+      <div class="donate-actions"><a href="https://venmo.com/u/dougdevitre" target="_blank" rel="noopener noreferrer" class="donate-btn">Support on Venmo</a> <a href="https://cash.app/$DougDevitre" target="_blank" rel="noopener noreferrer" class="donate-btn">Support on Cash App</a></div>
+      <span class="donate-subtext">Support pays for development time and running costs</span>
     </div>
   </section>
 
@@ -484,7 +481,7 @@
         <h2>Connect</h2>
         <ul>
           <li><a href="#updates">Get Updates</a></li>
-          <li><a href="#donate">Donate</a></li>
+          <li><a href="#support">Support development</a></li>
           <li><a href="https://cotrackpro.com" target="_blank" rel="noopener">CoTrackPro</a></li>
           <li><a href="#about">About</a></li>
         </ul>

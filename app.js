@@ -3,7 +3,8 @@
  * Everything the app shows comes from the JSON that render-hub.sh embeds in
  * index.html (#app-data): the projects (repos.json), the journey content
  * (journey.json) and the narration transcripts. Narration MP3s are optional:
- * a play button appears only when audio/manifest.json lists its clip.
+ * a play button appears only when audio/manifest.json lists a clip that speaks
+ * the words on this page (same sha), never an older recording.
  * Without JavaScript every door is still a working link.
  */
 (function () {
@@ -107,7 +108,10 @@
   fetch('audio/manifest.json', { cache: 'no-cache' })
     .then(function (r) { return r.ok ? r.json() : { clips: {} }; })
     .then(function (m) {
-      CLIPS = (m && m.clips) || {};
+      var recorded = (m && m.clips) || {};
+      Object.keys(DATA.clip_shas || {}).forEach(function (id) {
+        if (recorded[id] && recorded[id].sha === DATA.clip_shas[id]) CLIPS[id] = recorded[id];
+      });
       $all('[data-clip]').forEach(function (b) { if (CLIPS[b.getAttribute('data-clip')]) b.hidden = false; });
     })
     .catch(function () { /* no narration yet: buttons stay hidden */ });
@@ -123,7 +127,7 @@
     if (!clip) return;
     if (playingBtn === btn) { stopNarration(); return; }
     stopNarration();
-    player = new Audio(clip.file);
+    player = new Audio(clip.file + '?v=' + clip.sha); // a new recording is never hidden by a cached old one
     playingBtn = btn;
     narrating = true;
     btn.setAttribute('data-playing', 'true');

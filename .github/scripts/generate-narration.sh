@@ -47,10 +47,6 @@ CLIPS=$("$SCRIPT_DIR/narration-clips.sh" "$ROOT/.github/config")
 mkdir -p "$OUT_DIR"
 [ -f "$MANIFEST" ] || echo '{"clips":{}}' > "$MANIFEST"
 
-clip_sha() {
-  printf '%s|%s|%s|%s|%s' "$1" "$VOICE_ID" "$MODEL_ID" "$SETTINGS" "$FORMAT" | sha256sum | cut -c1-16
-}
-
 synthesize() {  # $1 text, $2 output path
   local body tmp code
   body=$(jq -n --arg text "$1" --arg model "$MODEL_ID" --argjson vs "$SETTINGS" \
@@ -79,7 +75,7 @@ IDS=$(echo "$CLIPS" | jq -r '.[].id')
 
 for id in $IDS; do
   text=$(echo "$CLIPS" | jq -r --arg id "$id" '.[] | select(.id == $id) | .text')
-  sha=$(clip_sha "$text")
+  sha=$(echo "$CLIPS" | jq -r --arg id "$id" '.[] | select(.id == $id) | .sha')
   file="audio/$id.mp3"
   current=$(jq -r --arg id "$id" '.clips[$id].sha // ""' "$MANIFEST")
   if [ "$current" = "$sha" ] && [ -s "$ROOT/$file" ]; then

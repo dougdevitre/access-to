@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # narration-clips.sh — Compose the homepage app's spoken scripts from config.
 #
-# Prints a JSON array of {id, text} to stdout. One source of truth for the words:
+# Prints a JSON array of {id, text, sha} to stdout. One source of truth for the words:
 # render-hub.sh embeds these as on-screen transcripts, and generate-narration.sh
 # speaks exactly the same text, so a transcript can never drift from its audio.
 #
@@ -20,7 +20,7 @@ for f in "$REPOS" "$JOURNEY" "$NARRATION"; do
   [ -f "$f" ] || { echo "narration-clips: missing $f" >&2; exit 1; }
 done
 
-jq -n \
+CLIPS=$(jq -n \
   --slurpfile repos "$REPOS" \
   --slurpfile journey "$JOURNEY" \
   --slurpfile narration "$NARRATION" '
@@ -50,4 +50,22 @@ jq -n \
                    (if $with != "" then "It works alongside \($with)." else empty end),
                    (if ($r.visibility // "public") == "private" then "It is coming soon." else empty end)
                  ] | join(" ")) } ]
-'
+')
+
+# The sha names one recording: its words plus the voice and settings that speak
+# them. generate-narration.sh records a clip when its sha is not in the audio
+# manifest, and the homepage plays a clip only when the two match, so an old
+# recording is never played over new words.
+VOICE_ID=$(jq -r '.voice_id' "$NARRATION")
+MODEL_ID=$(jq -r '.model_id' "$NARRATION")
+SETTINGS=$(jq -c '.voice_settings' "$NARRATION")
+FORMAT=$(jq -r '.output_format' "$NARRATION")
+
+SHAS=$(
+  for i in $(seq 0 $(( $(jq 'length' <<< "$CLIPS") - 1 ))); do
+    text=$(jq -r --argjson i "$i" '.[$i].text' <<< "$CLIPS")
+    printf '%s|%s|%s|%s|%s' "$text" "$VOICE_ID" "$MODEL_ID" "$SETTINGS" "$FORMAT" | sha256sum | cut -c1-16
+  done | jq -R . | jq -s .
+)
+
+jq --argjson shas "$SHAS" 'to_entries | map(.value + {sha: $shas[.key]})' <<< "$CLIPS"

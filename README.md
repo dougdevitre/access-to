@@ -9,7 +9,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](https://opensource.org/licenses/MIT)
 [![Live Site](https://img.shields.io/badge/Live_Site-GitHub_Pages-222?style=for-the-badge&logo=github&logoColor=white)](https://dougdevitre.org/)
 <!-- BEGIN GENERATED:badges -->
-[![Projects](https://img.shields.io/badge/Projects-18-5B7A3A?style=for-the-badge)](https://dougdevitre.org/about.html#pillars)
+[![Projects](https://img.shields.io/badge/Projects-19-5B7A3A?style=for-the-badge)](https://dougdevitre.org/about.html#pillars)
 [![Pillars](https://img.shields.io/badge/Pillars-15-2D5A7B?style=for-the-badge)](https://dougdevitre.org/about.html#pillars)
 <!-- END GENERATED:badges -->
 
@@ -84,6 +84,7 @@ Each skill's `SKILL.md` file teaches Claude a specialized workflow — from navi
 | **Workforce development staff** | [access-to-jobs](https://github.com/dougdevitre/access-to-jobs) — WIOA navigation and job matching across Missouri |
 | **Healthcare navigator** | [access-to-health](https://github.com/dougdevitre/access-to-health) — Medicaid/Medicare guidance and benefits enrollment support |
 | **Aspiring entrepreneur** | [access-to-business](https://github.com/dougdevitre/access-to-business) — Missouri startup guide with business launch tools |
+| **Developer or civic tech volunteer** | [access-to-data](https://github.com/dougdevitre/access-to-data) — open data sources with license and care notes, plus project ideas |
 
 Working on justice, peace, civics, community, food, energy, care, or relocation? See the full [Project Directory](#project-directory).
 
@@ -125,6 +126,7 @@ flowchart LR
         access_to_crew["<b>access-to-crew</b><br/>Block Crew"]
         access_to_care["<b>access-to-care</b><br/>Care Compass<br/><i>private beta, invite-only</i>"]
         access_to_freedom["<b>access-to-freedom</b><br/>Access to Freedom<br/><i>private beta, invite-only</i>"]
+        access_to_data["<b>access-to-data</b><br/>Access to Data"]
     end
     HUB --> BETA
     subgraph SKILLS ["Claude Skills"]
@@ -155,6 +157,7 @@ flowchart LR
     style access_to_crew fill:#4F6F3A,stroke:#1A1A1A,color:#fff
     style access_to_care fill:#7A4E6B,stroke:#1A1A1A,color:#fff
     style access_to_freedom fill:#2F6F6A,stroke:#1A1A1A,color:#fff
+    style access_to_data fill:#2B6777,stroke:#1A1A1A,color:#fff
     style access_to_housing fill:#2D7A9B,stroke:#1A1A1A,color:#fff
     style access_to_jobs fill:#7A6F5B,stroke:#1A1A1A,color:#fff
     style access_to_health fill:#D4585B,stroke:#1A1A1A,color:#fff
@@ -179,7 +182,7 @@ flowchart LR
 |:-------|:---------|
 | **Food** | [Access to Food](https://github.com/dougdevitre/access-to-food) |
 | **Justice** | [Access to Justice](https://github.com/dougdevitre/access-to-justice) |
-| **Civics** | [Access to Civics](https://github.com/dougdevitre/access-to-civics) |
+| **Civics** | [Access to Civics](https://github.com/dougdevitre/access-to-civics) · [Access to Data](https://github.com/dougdevitre/access-to-data) |
 | **Community** | [Block Crew](https://github.com/dougdevitre/access-to-crew) |
 | **Care** | Care Compass _(private beta, invite-only)_ · [Access for Seniors](https://github.com/dougdevitre/access-for-seniors) |
 | **Mobility** | Access to Freedom _(private beta, invite-only)_ |
@@ -207,6 +210,7 @@ flowchart LR
 | [access-to-crew](https://github.com/dougdevitre/access-to-crew) | Community | Missouri | St. Louis civic volunteering backend that turns 311 complaints into cleanup sessions, gated by a Tier-0 volunteer-safety classifier | ![Beta](https://img.shields.io/badge/-Beta-8A5A44?style=flat-square) |
 | access-to-care | Care | Nationwide | Helps a family go from no conversation to a living care plan, designed to be readable by a 10-year-old and a senior with low vision | ![Private beta](https://img.shields.io/badge/-Private_beta-6B6B6B?style=flat-square) Invite-only for now. |
 | access-to-freedom | Mobility | Global | Calm, trauma-informed navigator for people planning to move abroad, from first thought to a concrete 12-month plan | ![Private beta](https://img.shields.io/badge/-Private_beta-6B6B6B?style=flat-square) Invite-only for now. |
+| [access-to-data](https://github.com/dougdevitre/access-to-data) | Civics | Global | Plain-language list of open data sources, with notes on access, license and care, plus project ideas for developers | ![Beta](https://img.shields.io/badge/-Beta-8A5A44?style=flat-square) |
 | [access-to-housing](https://github.com/dougdevitre/access-to-housing) | Housing | Nationwide | PropTech intelligence, market analysis, Fair Housing compliance | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
 | [access-to-jobs](https://github.com/dougdevitre/access-to-jobs) | Jobs | Missouri | WIOA navigation, job matching across 114 Missouri counties | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
 | [access-to-health](https://github.com/dougdevitre/access-to-health) | Health | Nationwide | Healthcare navigation, benefits enrollment, Medicaid/Medicare | ![Active](https://img.shields.io/badge/-Active-5B7A3A?style=flat-square) |
@@ -353,7 +357,7 @@ They're independent but complementary. A person navigating one access gap often 
 <!-- BEGIN GENERATED:impact -->
 | | | | |
 |:---:|:---:|:---:|:---:|
-| **15** | **18** | **15** | **114** |
+| **15** | **19** | **16** | **114** |
 | Pillars | Projects | Open-Source Repos | MO Counties Covered |
 <!-- END GENERATED:impact -->
 

@@ -1,6 +1,6 @@
 # Housing — Video Script (2-3 min)
 
-> Generated from repos.json + content.json | 2026-12-24
+> Generated from repos.json + content.json | 2026-12-26
 
 ## HOOK (0:00 - 0:15)
 
@@ -16,7 +16,7 @@
 **Visual:** Stats and pain points
 
 **Voiceover:**
-"Right now, real estate professionals, investors, and housing counselors face a critical access gap. PropTech intelligence, market analysis, Fair Housing compliance. But navigating this space is complex, the rules change constantly, and most people don't know where to start."
+"Right now, real estate professionals, investors, and housing counselors face a critical access gap. PropTech intelligence and market analysis, with Fair Housing guardrails. But navigating this space is complex, the rules change constantly, and most people don't know where to start."
 
 ---
 
@@ -42,7 +42,7 @@ No code. No API keys. No subscription."
 
 **Voiceover:**
 "Here's what you can do with it:
-Run a comparative market analysis with climate risk scoring. Check Fair Housing compliance before listing a property. Generate an investment feasibility report for multifamily housing
+Run a comparative market analysis with climate risk scoring. Review a listing for Fair Housing concerns before a person signs off. Generate an investment feasibility report for multifamily housing
 
 Each conversation is grounded in domain expertise — not generic AI."
 

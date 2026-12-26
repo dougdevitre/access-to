@@ -1,11 +1,11 @@
 # Health — Infographic Data
 
-> Generated from repos.json + content.json | 2026-12-24
+> Generated from repos.json + content.json | 2026-12-26
 
 ## Header
 
 - Title: Access To Health
-- Subtitle: Guiding families through healthcare access and benefits
+- Subtitle: Helping health workers connect people to care and support
 - Brand color: #D4585B
 - Icon: health
 
@@ -18,7 +18,7 @@
 - 15 pillars of human access
 - 18 active projects
 - 15 open-source repositories (MIT or Apache 2.0)
-- 114 Missouri counties covered
+- 5 projects open in a browser today
 
 ## Audience
 
@@ -34,9 +34,9 @@
 
 ## Use Cases
 
-- Determine Medicaid eligibility and walk through the application process
-- Compare Medicare Advantage plans for a client's specific needs
-- Navigate CHIP enrollment for children in a mixed-status family
+- Screen for social needs and list help by urgency
+- Look up where to apply for Medicaid, SNAP and WIC, with Missouri income limits as the example
+- Plan an outreach campaign for a community health center
 
 ## Connections
 
@@ -53,7 +53,7 @@ Health connects to:
 
 ## Call to Action
 
-Navigate healthcare access
+Explore public health tools
 https://dougdevitre.org | github.com/dougdevitre/access-to-health
 
 ## Design Notes

@@ -1,10 +1,10 @@
 # Health — Podcast Episode Outline (20-30 min)
 
-> Generated from repos.json + content.json | 2026-12-24
+> Generated from repos.json + content.json | 2026-12-26
 
 ## Episode Title
 
-"Access To Health: Guiding families through healthcare access and benefits"
+"Access To Health: Helping health workers connect people to care and support"
 
 ## Episode Summary
 
@@ -27,17 +27,17 @@ A deep dive into how AI-powered Claude Skills are closing the health access gap 
 
 ## Segment 3: Use Cases Deep Dive (8 min)
 
-### Determine Medicaid eligibility and walk through the application process
+### Screen for social needs and list help by urgency
 - How it works in practice
 - Who benefits most
 - Real-world example
 
-### Compare Medicare Advantage plans for a client's specific needs
+### Look up where to apply for Medicaid, SNAP and WIC, with Missouri income limits as the example
 - How it works in practice
 - Who benefits most
 - Real-world example
 
-### Navigate CHIP enrollment for children in a mixed-status family
+### Plan an outreach campaign for a community health center
 - How it works in practice
 - Who benefits most
 - Real-world example
@@ -64,7 +64,7 @@ A deep dive into how AI-powered Claude Skills are closing the health access gap 
 - Step-by-step: how a listener can start using access-to-health today
 - How to contribute (CONTRIBUTING.md)
 - Where to find help: https://dougdevitre.org, dougdevitre@gmail.com
-- Call to action: Navigate healthcare access
+- Call to action: Explore public health tools
 
 ---
 
@@ -76,7 +76,7 @@ A deep dive into how AI-powered Claude Skills are closing the health access gap 
 
 ## Key Quotes to Hit
 
-- "Guiding families through healthcare access and benefits"
+- "Helping health workers connect people to care and support"
 - "Open-source AI tools closing the access gaps that matter most"
 - "No code, no API keys, no cost — just upload and start talking"
 

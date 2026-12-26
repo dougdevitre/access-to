@@ -1,6 +1,6 @@
 # Peace — Social Media Copy
 
-> Generated from repos.json + content.json | 2026-12-24
+> Generated from repos.json + content.json | 2026-12-26
 
 ## Twitter/X (280 chars)
 
@@ -11,7 +11,7 @@ Calmer conversations when the stakes are high. Free, open-source Claude Skill fo
 Route a conflict to the right module through an 80-trigger intake with a safety gate — now possible with a free AI skill. Access To Peace gives mediators a domain expert in their pocket. https://dougdevitre.org #OpenSource
 
 ### Stats Post
-15 pillars. 18 projects. 15 open source. 114 Missouri counties covered. One mission: close the access gap. https://dougdevitre.org #AccessTo
+15 pillars. 18 projects. 15 open source. 5 open in a browser. One mission: close the access gap. https://dougdevitre.org #AccessTo
 
 ### Connection Post
 Peace doesn't work alone. It connects to Safety because real problems cross boundaries. That's the Access To difference. #CivicTech

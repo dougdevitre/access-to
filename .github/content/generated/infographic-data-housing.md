@@ -1,6 +1,6 @@
 # Housing — Infographic Data
 
-> Generated from repos.json + content.json | 2026-12-24
+> Generated from repos.json + content.json | 2026-12-26
 
 ## Header
 
@@ -11,15 +11,15 @@
 
 ## Key Numbers
 
-- **modules:** 74
-- **pods:** 6
+- **modules:** 82
+- **pods:** 7
 
 ## Ecosystem Stats
 
 - 15 pillars of human access
 - 18 active projects
 - 15 open-source repositories (MIT or Apache 2.0)
-- 114 Missouri counties covered
+- 5 projects open in a browser today
 
 ## Audience
 
@@ -36,7 +36,7 @@
 ## Use Cases
 
 - Run a comparative market analysis with climate risk scoring
-- Check Fair Housing compliance before listing a property
+- Review a listing for Fair Housing concerns before a person signs off
 - Generate an investment feasibility report for multifamily housing
 
 ## Connections

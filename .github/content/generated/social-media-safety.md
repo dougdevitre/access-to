@@ -1,17 +1,17 @@
 # Safety — Social Media Copy
 
-> Generated from repos.json + content.json | 2026-12-24
+> Generated from repos.json + content.json | 2026-12-26
 
 ## Twitter/X (280 chars)
 
 ### Launch Post
-Trauma-informed AI for safety planning and crisis response. Free, open-source Claude Skill for DV advocates. Clone. Upload. Converse. No code required. github.com/dougdevitre/access-to-safety #AccessTo #CivicTech #AI
+Trauma-informed AI for safety planning and finding crisis resources. Free, open-source Claude Skill for DV advocates. Clone. Upload. Converse. No code required. github.com/dougdevitre/access-to-safety #AccessTo #CivicTech #AI
 
 ### Use Case Post
 Build a personalized safety plan addressing housing, health, and legal needs — now possible with a free AI skill. Access To Safety gives DV advocates a domain expert in their pocket. https://dougdevitre.org #OpenSource
 
 ### Stats Post
-15 pillars. 18 projects. 15 open source. 114 Missouri counties covered. One mission: close the access gap. https://dougdevitre.org #AccessTo
+15 pillars. 18 projects. 15 open source. 5 open in a browser. One mission: close the access gap. https://dougdevitre.org #AccessTo
 
 ### Connection Post
 Safety doesn't work alone. It connects to Health because real problems cross boundaries. That's the Access To difference. #CivicTech
@@ -22,7 +22,7 @@ Safety doesn't work alone. It connects to Health because real problems cross bou
 
 ### Announcement Post
 
-**Trauma-informed AI for safety planning and crisis response**
+**Trauma-informed AI for safety planning and finding crisis resources**
 
 I'm excited to share Access To Safety — a free, open-source AI tool for DV advocates, crisis counselors, and legal aid attorneys.
 
@@ -46,7 +46,7 @@ Learn more: https://dougdevitre.org
 
 ## Instagram/Visual Post Caption
 
-Trauma-informed AI for safety planning and crisis response.
+Trauma-informed AI for safety planning and finding crisis resources.
 
 Free AI tool for DV advocates.
 3 steps: Clone. Upload. Converse.

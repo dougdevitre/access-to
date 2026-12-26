@@ -1,12 +1,12 @@
 # Health — Slide Deck
 
-> Generated from repos.json + content.json | 2026-12-24
+> Generated from repos.json + content.json | 2026-12-26
 
 ---
 
 ## Slide 1: Title
 
-**Guiding families through healthcare access and benefits**
+**Helping health workers connect people to care and support**
 
 Access To Health | nationwide
 By Doug Devitre | Access To
@@ -19,7 +19,7 @@ By Doug Devitre | Access To
 
 - Who is affected: healthcare navigators, social workers, benefits counselors
 - Geographic scope: nationwide
-- Why it matters: Healthcare navigation, benefits enrollment, Medicaid/Medicare
+- Why it matters: Public health toolkit: social needs screening, finding help by urgency, benefits basics and outreach
 
 ---
 
@@ -38,9 +38,9 @@ No code. No API keys. No cost.
 
 ## Slide 4: Use Cases
 
-1. Determine Medicaid eligibility and walk through the application process
-2. Compare Medicare Advantage plans for a client's specific needs
-3. Navigate CHIP enrollment for children in a mixed-status family
+1. Screen for social needs and list help by urgency
+2. Look up where to apply for Medicaid, SNAP and WIC, with Missouri income limits as the example
+3. Plan an outreach campaign for a community health center
 
 ---
 
@@ -74,14 +74,14 @@ Flow: safety → health → housing → services
 - 15 pillars of human access
 - 18 active projects
 - 15 open-source repositories (MIT or Apache 2.0)
-- 114 Missouri counties covered
+- 5 projects open in a browser today
 - MIT open source — free forever
 
 ---
 
 ## Slide 9: Call to Action
 
-**Navigate healthcare access**
+**Explore public health tools**
 
 - GitHub: github.com/dougdevitre/access-to-health
 - Site: https://dougdevitre.org

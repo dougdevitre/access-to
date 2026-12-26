@@ -1,6 +1,6 @@
 # Education — Video Script (2-3 min)
 
-> Generated from repos.json + content.json | 2026-12-24
+> Generated from repos.json + content.json | 2026-12-26
 
 ## HOOK (0:00 - 0:15)
 

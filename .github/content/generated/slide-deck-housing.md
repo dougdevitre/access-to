@@ -1,6 +1,6 @@
 # Housing — Slide Deck
 
-> Generated from repos.json + content.json | 2026-12-24
+> Generated from repos.json + content.json | 2026-12-26
 
 ---
 
@@ -19,7 +19,7 @@ By Doug Devitre | Access To
 
 - Who is affected: real estate professionals, investors, housing counselors
 - Geographic scope: nationwide
-- Why it matters: PropTech intelligence, market analysis, Fair Housing compliance
+- Why it matters: PropTech intelligence and market analysis, with Fair Housing guardrails
 
 ---
 
@@ -39,15 +39,15 @@ No code. No API keys. No cost.
 ## Slide 4: Use Cases
 
 1. Run a comparative market analysis with climate risk scoring
-2. Check Fair Housing compliance before listing a property
+2. Review a listing for Fair Housing concerns before a person signs off
 3. Generate an investment feasibility report for multifamily housing
 
 ---
 
 ## Slide 5: Key Stats
 
-| modules | 74 |
-| pods | 6 |
+| modules | 82 |
+| pods | 7 |
 
 ---
 
@@ -76,7 +76,7 @@ Flow: safety → health → housing → services
 - 15 pillars of human access
 - 18 active projects
 - 15 open-source repositories (MIT or Apache 2.0)
-- 114 Missouri counties covered
+- 5 projects open in a browser today
 - MIT open source — free forever
 
 ---

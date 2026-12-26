@@ -1,10 +1,10 @@
 # Jobs — Podcast Episode Outline (20-30 min)
 
-> Generated from repos.json + content.json | 2026-12-24
+> Generated from repos.json + content.json | 2026-12-26
 
 ## Episode Title
 
-"Access To Jobs: Workforce navigation for every Missouri county"
+"Access To Jobs: Workforce navigation for Missouri"
 
 ## Episode Summary
 
@@ -27,7 +27,7 @@ A deep dive into how AI-powered Claude Skills are closing the jobs access gap fo
 
 ## Segment 3: Use Cases Deep Dive (8 min)
 
-### Match a job seeker to WIOA-eligible training programs in their county
+### Match a job seeker to Missouri WIOA programs, then confirm with a Job Center
 - How it works in practice
 - Who benefits most
 - Real-world example
@@ -77,7 +77,7 @@ A deep dive into how AI-powered Claude Skills are closing the jobs access gap fo
 
 ## Key Quotes to Hit
 
-- "Workforce navigation for every Missouri county"
+- "Workforce navigation for Missouri"
 - "Open-source AI tools closing the access gaps that matter most"
 - "No code, no API keys, no cost — just upload and start talking"
 

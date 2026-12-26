@@ -1,6 +1,6 @@
 # Business — Social Media Copy
 
-> Generated from repos.json + content.json | 2026-12-24
+> Generated from repos.json + content.json | 2026-12-26
 
 ## Twitter/X (280 chars)
 
@@ -11,7 +11,7 @@ From idea to launch — AI-guided startup support. Free, open-source Claude Skil
 Build a lean business plan with market validation steps — now possible with a free AI skill. Access To Business gives aspiring entrepreneurs a domain expert in their pocket. https://dougdevitre.org #OpenSource
 
 ### Stats Post
-15 pillars. 18 projects. 15 open source. 114 Missouri counties covered. One mission: close the access gap. https://dougdevitre.org #AccessTo
+15 pillars. 18 projects. 15 open source. 5 open in a browser. One mission: close the access gap. https://dougdevitre.org #AccessTo
 
 ### Connection Post
 Business doesn't work alone. It connects to Jobs because real problems cross boundaries. That's the Access To difference. #CivicTech

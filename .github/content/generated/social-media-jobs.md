@@ -11,7 +11,7 @@ Workforce navigation for Missouri. Free, open-source Claude Skill for workforce 
 Match a job seeker to Missouri WIOA programs, then confirm with a Job Center — now possible with a free AI skill. Access To Jobs gives workforce development staff a domain expert in their pocket. https://dougdevitre.org #OpenSource
 
 ### Stats Post
-15 pillars. 18 projects. 15 open source. 5 open in a browser. One mission: close the access gap. https://dougdevitre.org #AccessTo
+15 pillars. 19 projects. 16 open source. 5 open in a browser. One mission: close the access gap. https://dougdevitre.org #AccessTo
 
 ### Connection Post
 Jobs doesn't work alone. It connects to Education because real problems cross boundaries. That's the Access To difference. #CivicTech
@@ -35,7 +35,7 @@ What you can do:
 2. Navigate On-the-Job Training funding requirements
 3. Build a career pathway from assessment to placement
 
-It's part of the Access To ecosystem — 15 pillars, 18 projects, 15 of them open source.
+It's part of the Access To ecosystem — 15 pillars, 19 projects, 16 of them open source.
 
 Try it: github.com/dougdevitre/access-to-jobs
 Learn more: https://dougdevitre.org

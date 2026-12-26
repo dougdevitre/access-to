@@ -55,7 +55,7 @@ A deep dive into how AI-powered Claude Skills are closing the safety access gap 
 
 ## Segment 5: The Bigger Picture (5 min)
 
-- The Access To ecosystem: 15 pillars, 18 projects
+- The Access To ecosystem: 15 pillars, 19 projects
 - Founded by Doug Devitre (CoTrackPro)
 - Open source model: why free matters for civic tech
 - Built for: family court professionals, attorneys, social workers, employee assistance professionals, legal technologists

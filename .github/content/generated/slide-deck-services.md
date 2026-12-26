@@ -73,8 +73,8 @@ Flow: safety → health → housing → services
 ## Slide 8: The Ecosystem
 
 - 15 pillars of human access
-- 18 active projects
-- 15 open-source repositories (MIT or Apache 2.0)
+- 19 active projects
+- 16 open-source repositories (MIT or Apache 2.0)
 - 5 projects open in a browser today
 - MIT open source — free forever
 

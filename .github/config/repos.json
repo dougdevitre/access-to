@@ -386,6 +386,22 @@
       "icon": "jobs",
       "audience": ["employees", "HR generalists", "small employers"],
       "cta": "Explore HR guidance"
+    },
+    {
+      "name": "access-to-data",
+      "pillar": "civics",
+      "title": "Access to Data",
+      "description": "Plain-language list of open data sources, with notes on access, license and care, plus project ideas for developers",
+      "scope": "global",
+      "role": "tool",
+      "status": "beta",
+      "visibility": "public",
+      "connects_to": ["access-to-food", "access-to-housing", "access-to-civics", "access-for-seniors"],
+      "tagline": "Open data you can use, with the care notes included",
+      "color": "2B6777",
+      "icon": "data",
+      "audience": ["developers", "civic tech volunteers", "local data groups"],
+      "cta": "Browse the data list"
     }
   ]
 }

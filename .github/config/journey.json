@@ -84,6 +84,10 @@
     "access-to-care": { "adopter": "family caregivers and care managers", "pilot": "one family's first living care plan" },
     "access-to-freedom": { "adopter": "relocation advocates", "pilot": "one family's twelve-month plan" },
     "access-to-experts": { "adopter": "practitioner networks", "pilot": "one practitioner's methodology as a guided playbook" },
-    "access-to-hr": { "adopter": "small employers", "pilot": "one workplace's policy questions" }
+    "access-to-hr": { "adopter": "small employers", "pilot": "one workplace's policy questions" },
+    "access-to-data": {
+      "adopter": "civic developers and local data groups",
+      "pilot": "one small app built from a project idea"
+    }
   }
 }

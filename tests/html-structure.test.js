@@ -172,7 +172,7 @@ describe('HTML document structure', () => {
           expect(crossLinks.find('a').length).toBe(10);
         });
 
-        test('has a donate section', () => {
+        test('has a support section', () => {
           expect($('.donate-section').length).toBe(1);
         });
 

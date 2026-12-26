@@ -51,7 +51,7 @@ describe('Navigation', () => {
           expect(ghLink.length).toBe(1);
         });
 
-        test('nav contains donate link', () => {
+        test('nav contains support link', () => {
           const donateLink = $('nav.topbar-links a.nav-donate');
           expect(donateLink.length).toBe(1);
         });

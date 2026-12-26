@@ -44,7 +44,11 @@ jobs:
           fi
           .github/scripts/generate-narration.sh
 
+      # Runs even when a clip failed (out of credits, say), so the clips that were
+      # recorded and paid for are kept. The job still ends red. A clip that is not
+      # up to date has no play button until it is recorded.
       - name: Commit audio
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -53,5 +57,11 @@ jobs:
             echo "No narration changes."
           else
             git commit -m "Generate narration audio [skip ci]"
-            git push
+            # Generate Content can push to main at the same moment.
+            for attempt in 1 2 3; do
+              if git pull --rebase --quiet origin "$GITHUB_REF_NAME" && git push; then exit 0; fi
+              sleep 5
+            done
+            echo "::error::Could not push after 3 tries."
+            exit 1
           fi

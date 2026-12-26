@@ -118,4 +118,4 @@ The model name check has its own guide: [Shared Claude models](../shared-models.
 - Keep keys and tokens in repository secrets. Never put them in a file, an issue or a log.
 - Give each token the fewest rights it needs. The drift check needs read access only.
 - Never remove crisis, legal or benefits information just to make a check pass.
-- Merging a change to `repos.json` or `journey.json` can start new narration, which uses ElevenLabs credits. Run `.github/scripts/generate-narration.sh --dry-run` first.
+- Merging a change to `repos.json` or `journey.json` can start new narration, which uses ElevenLabs credits. Run `.github/scripts/generate-narration.sh --dry-run` first, and check that the ElevenLabs account has enough credits left. If a clip can't be recorded, its Listen button stays hidden. To try again, open the Generate Narration workflow on GitHub and select **Run workflow**.

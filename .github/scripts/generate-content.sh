@@ -47,7 +47,7 @@ FONT_BODY=$(jq -r '.brand.fonts.body' "$CONTENT_FILE")
 BRAND_STATS_PILLARS=$(jq '[.repos[] | select(.role != "hub" and (.listed // true)) | .pillar] | unique | length' "$REPOS_FILE")
 BRAND_STATS_PROJECTS=$(jq '[.repos[] | select(.role != "hub" and (.listed // true))] | length' "$REPOS_FILE")
 BRAND_STATS_OPEN_SOURCE=$(jq '[.repos[] | select(.role != "hub" and (.listed // true) and ((.visibility // "public") == "public"))] | length' "$REPOS_FILE")
-BRAND_STATS_COUNTIES=$(jq -r '.brand.stats.counties' "$CONTENT_FILE")
+BRAND_STATS_WEB=$(jq '[.repos[] | select(.role != "hub" and (.listed // true) and .live_url != null and ((.visibility // "public") == "public"))] | length' "$REPOS_FILE")
 BRAND_AUDIENCES=$(jq -r '.brand.audiences // [] | join(", ")' "$CONTENT_FILE")
 OWNER=$(jq -r '.owner' "$REPOS_FILE")
 DATE=$(date -u '+%Y-%m-%d')
@@ -188,7 +188,7 @@ for i in $(seq 0 $((REPO_COUNT - 1))); do
       -e "s|{{BRAND_STATS_PILLARS}}|$BRAND_STATS_PILLARS|g" \
       -e "s|{{BRAND_STATS_PROJECTS}}|$BRAND_STATS_PROJECTS|g" \
       -e "s|{{BRAND_STATS_OPEN_SOURCE}}|$BRAND_STATS_OPEN_SOURCE|g" \
-      -e "s|{{BRAND_STATS_COUNTIES}}|$BRAND_STATS_COUNTIES|g" \
+      -e "s|{{BRAND_STATS_WEB}}|$BRAND_STATS_WEB|g" \
       -e "s|{{BRAND_AUDIENCES}}|$BRAND_AUDIENCES|g" \
       -e "s|{{FOUNDER}}|$FOUNDER|g" \
       -e "s|{{OWNER}}|$OWNER|g" \

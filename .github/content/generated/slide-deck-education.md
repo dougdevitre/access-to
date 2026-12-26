@@ -1,6 +1,6 @@
 # Education — Slide Deck
 
-> Generated from repos.json + content.json | 2026-12-24
+> Generated from repos.json + content.json | 2026-12-26
 
 ---
 
@@ -74,7 +74,7 @@ Flow: education → jobs → services → business
 - 15 pillars of human access
 - 18 active projects
 - 15 open-source repositories (MIT or Apache 2.0)
-- 114 Missouri counties covered
+- 5 projects open in a browser today
 - MIT open source — free forever
 
 ---

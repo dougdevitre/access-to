@@ -1,12 +1,12 @@
 # Safety — Slide Deck
 
-> Generated from repos.json + content.json | 2026-12-24
+> Generated from repos.json + content.json | 2026-12-26
 
 ---
 
 ## Slide 1: Title
 
-**Trauma-informed AI for safety planning and crisis response**
+**Trauma-informed AI for safety planning and finding crisis resources**
 
 Access To Safety | nationwide
 By Doug Devitre | Access To
@@ -75,7 +75,7 @@ Flow: safety → health → housing → services
 - 15 pillars of human access
 - 18 active projects
 - 15 open-source repositories (MIT or Apache 2.0)
-- 114 Missouri counties covered
+- 5 projects open in a browser today
 - MIT open source — free forever
 
 ---

@@ -1,12 +1,12 @@
 # Jobs — Slide Deck
 
-> Generated from repos.json + content.json | 2026-12-24
+> Generated from repos.json + content.json | 2026-12-26
 
 ---
 
 ## Slide 1: Title
 
-**Workforce navigation for every Missouri county**
+**Workforce navigation for Missouri**
 
 Access To Jobs | missouri
 By Doug Devitre | Access To
@@ -19,7 +19,7 @@ By Doug Devitre | Access To
 
 - Who is affected: workforce development staff, job seekers, career counselors
 - Geographic scope: missouri
-- Why it matters: WIOA navigation, job matching across 114 Missouri counties
+- Why it matters: WIOA programs, resumes and interview practice for Missouri, with local detail for St. Charles County so far
 
 ---
 
@@ -38,7 +38,7 @@ No code. No API keys. No cost.
 
 ## Slide 4: Use Cases
 
-1. Match a job seeker to WIOA-eligible training programs in their county
+1. Match a job seeker to Missouri WIOA programs, then confirm with a Job Center
 2. Navigate On-the-Job Training funding requirements
 3. Build a career pathway from assessment to placement
 
@@ -46,7 +46,7 @@ No code. No API keys. No cost.
 
 ## Slide 5: Key Stats
 
-| counties | 114 |
+
 
 ---
 
@@ -75,7 +75,7 @@ Flow: education → jobs → services → business
 - 15 pillars of human access
 - 18 active projects
 - 15 open-source repositories (MIT or Apache 2.0)
-- 114 Missouri counties covered
+- 5 projects open in a browser today
 - MIT open source — free forever
 
 ---

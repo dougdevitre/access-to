@@ -1,6 +1,6 @@
 # Health — Video Script (2-3 min)
 
-> Generated from repos.json + content.json | 2026-12-24
+> Generated from repos.json + content.json | 2026-12-26
 
 ## HOOK (0:00 - 0:15)
 
@@ -16,7 +16,7 @@
 **Visual:** Stats and pain points
 
 **Voiceover:**
-"Right now, healthcare navigators, social workers, and benefits counselors face a critical access gap. Healthcare navigation, benefits enrollment, Medicaid/Medicare. But navigating this space is complex, the rules change constantly, and most people don't know where to start."
+"Right now, healthcare navigators, social workers, and benefits counselors face a critical access gap. Public health toolkit: social needs screening, finding help by urgency, benefits basics and outreach. But navigating this space is complex, the rules change constantly, and most people don't know where to start."
 
 ---
 
@@ -42,7 +42,7 @@ No code. No API keys. No subscription."
 
 **Voiceover:**
 "Here's what you can do with it:
-Determine Medicaid eligibility and walk through the application process. Compare Medicare Advantage plans for a client's specific needs. Navigate CHIP enrollment for children in a mixed-status family
+Screen for social needs and list help by urgency. Look up where to apply for Medicaid, SNAP and WIC, with Missouri income limits as the example. Plan an outreach campaign for a community health center
 
 Each conversation is grounded in domain expertise — not generic AI."
 
@@ -62,7 +62,7 @@ Each conversation is grounded in domain expertise — not generic AI."
 **Visual:** GitHub link + website
 
 **Voiceover:**
-"Navigate healthcare access. It's free, it's open source, and it's built for people like you.
+"Explore public health tools. It's free, it's open source, and it's built for people like you.
 
 Visit https://dougdevitre.org or find us on GitHub."
 

@@ -1,6 +1,6 @@
 # Housing — Podcast Episode Outline (20-30 min)
 
-> Generated from repos.json + content.json | 2026-12-24
+> Generated from repos.json + content.json | 2026-12-26
 
 ## Episode Title
 
@@ -32,7 +32,7 @@ A deep dive into how AI-powered Claude Skills are closing the housing access gap
 - Who benefits most
 - Real-world example
 
-### Check Fair Housing compliance before listing a property
+### Review a listing for Fair Housing concerns before a person signs off
 - How it works in practice
 - Who benefits most
 - Real-world example

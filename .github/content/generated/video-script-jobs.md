@@ -1,6 +1,6 @@
 # Jobs — Video Script (2-3 min)
 
-> Generated from repos.json + content.json | 2026-12-24
+> Generated from repos.json + content.json | 2026-12-26
 
 ## HOOK (0:00 - 0:15)
 
@@ -16,7 +16,7 @@
 **Visual:** Stats and pain points
 
 **Voiceover:**
-"Right now, workforce development staff, job seekers, and career counselors face a critical access gap. WIOA navigation, job matching across 114 Missouri counties. But navigating this space is complex, the rules change constantly, and most people don't know where to start."
+"Right now, workforce development staff, job seekers, and career counselors face a critical access gap. WIOA programs, resumes and interview practice for Missouri, with local detail for St. Charles County so far. But navigating this space is complex, the rules change constantly, and most people don't know where to start."
 
 ---
 
@@ -42,7 +42,7 @@ No code. No API keys. No subscription."
 
 **Voiceover:**
 "Here's what you can do with it:
-Match a job seeker to WIOA-eligible training programs in their county. Navigate On-the-Job Training funding requirements. Build a career pathway from assessment to placement
+Match a job seeker to Missouri WIOA programs, then confirm with a Job Center. Navigate On-the-Job Training funding requirements. Build a career pathway from assessment to placement
 
 Each conversation is grounded in domain expertise — not generic AI."
 

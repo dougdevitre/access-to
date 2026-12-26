@@ -70,7 +70,7 @@ Flow: {{STORY_FLOW}}
 - {{BRAND_STATS_PILLARS}} pillars of human access
 - {{BRAND_STATS_PROJECTS}} active projects
 - {{BRAND_STATS_OPEN_SOURCE}} open-source repositories (MIT or Apache 2.0)
-- {{BRAND_STATS_COUNTIES}} Missouri counties covered
+- {{BRAND_STATS_WEB}} projects open in a browser today
 - MIT open source — free forever
 
 ---

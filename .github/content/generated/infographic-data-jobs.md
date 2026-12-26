@@ -1,24 +1,24 @@
 # Jobs — Infographic Data
 
-> Generated from repos.json + content.json | 2026-12-24
+> Generated from repos.json + content.json | 2026-12-26
 
 ## Header
 
 - Title: Access To Jobs
-- Subtitle: Workforce navigation for every Missouri county
+- Subtitle: Workforce navigation for Missouri
 - Brand color: #7A6F5B
 - Icon: jobs
 
 ## Key Numbers
 
-- **counties:** 114
+
 
 ## Ecosystem Stats
 
 - 15 pillars of human access
 - 18 active projects
 - 15 open-source repositories (MIT or Apache 2.0)
-- 114 Missouri counties covered
+- 5 projects open in a browser today
 
 ## Audience
 
@@ -34,7 +34,7 @@
 
 ## Use Cases
 
-- Match a job seeker to WIOA-eligible training programs in their county
+- Match a job seeker to Missouri WIOA programs, then confirm with a Job Center
 - Navigate On-the-Job Training funding requirements
 - Build a career pathway from assessment to placement
 

@@ -39,5 +39,11 @@ jobs:
             echo "No content changes to commit"
           else
             git commit -m "Auto-generate content from config [skip ci]"
-            git push
+            # Generate Narration can push to main at the same moment.
+            for attempt in 1 2 3; do
+              if git pull --rebase --quiet origin "$GITHUB_REF_NAME" && git push; then exit 0; fi
+              sleep 5
+            done
+            echo "::error::Could not push after 3 tries."
+            exit 1
           fi

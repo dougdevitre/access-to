@@ -1,10 +1,10 @@
 # Safety — Podcast Episode Outline (20-30 min)
 
-> Generated from repos.json + content.json | 2026-12-24
+> Generated from repos.json + content.json | 2026-12-26
 
 ## Episode Title
 
-"Access To Safety: Trauma-informed AI for safety planning and crisis response"
+"Access To Safety: Trauma-informed AI for safety planning and finding crisis resources"
 
 ## Episode Summary
 
@@ -77,7 +77,7 @@ A deep dive into how AI-powered Claude Skills are closing the safety access gap 
 
 ## Key Quotes to Hit
 
-- "Trauma-informed AI for safety planning and crisis response"
+- "Trauma-informed AI for safety planning and finding crisis resources"
 - "Open-source AI tools closing the access gaps that matter most"
 - "No code, no API keys, no cost — just upload and start talking"
 

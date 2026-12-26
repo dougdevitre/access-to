@@ -11,7 +11,7 @@
 {{USE_CASE_FIRST_SHORT}} — now possible with a free AI skill. Access To {{PILLAR_NAME}} gives {{AUDIENCE_FIRST}} a domain expert in their pocket. {{BRAND_URL}} #OpenSource
 
 ### Stats Post
-{{BRAND_STATS_PILLARS}} pillars. {{BRAND_STATS_PROJECTS}} projects. {{BRAND_STATS_OPEN_SOURCE}} open source. {{BRAND_STATS_COUNTIES}} Missouri counties covered. One mission: close the access gap. {{BRAND_URL}} #AccessTo
+{{BRAND_STATS_PILLARS}} pillars. {{BRAND_STATS_PROJECTS}} projects. {{BRAND_STATS_OPEN_SOURCE}} open source. {{BRAND_STATS_WEB}} open in a browser. One mission: close the access gap. {{BRAND_URL}} #AccessTo
 
 ### Connection Post
 {{PILLAR_NAME}} doesn't work alone. It connects to {{CONNECTIONS_FIRST}} because real problems cross boundaries. That's the Access To difference. #CivicTech

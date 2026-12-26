@@ -134,7 +134,8 @@ jq -r --slurpfile icons "$ICONS_FILE" --arg install_help "$INSTALL_HELP_URL" \
 PROJECT_COUNT=$(jq "($PROJECTS_JQ) | length" "$REPOS_FILE")
 PILLAR_COUNT=$(jq "($PROJECTS_JQ) | map(.pillar) | unique | length" "$REPOS_FILE")
 OPEN_SOURCE_COUNT=$(jq "($PROJECTS_JQ) | map(select((.visibility // \"public\") == \"public\")) | length" "$REPOS_FILE")
-COUNTIES=$(jq -r '.repos[] | select(.role == "hub") | .key_stats.counties // 0' "$REPOS_FILE")
+# Public projects a person can open in a browser today (a live_url, not private).
+WEB_COUNT=$(jq "($PROJECTS_JQ) | map(select(.live_url != null and (.visibility // \"public\") == \"public\")) | length" "$REPOS_FILE")
 
 if [ "$PROJECT_COUNT" -eq 0 ]; then
   log_error "No listed projects found in repos.json — refusing to render an empty hub"
@@ -145,7 +146,7 @@ cat > "$WORK_DIR/stats" <<EOF
     <div class="stat"><div class="stat-number" data-target="$PILLAR_COUNT">$PILLAR_COUNT</div><div class="stat-label">Pillars</div></div>
     <div class="stat"><div class="stat-number" data-target="$PROJECT_COUNT">$PROJECT_COUNT</div><div class="stat-label">Projects</div></div>
     <div class="stat"><div class="stat-number" data-target="$OPEN_SOURCE_COUNT">$OPEN_SOURCE_COUNT</div><div class="stat-label">Open-Source Repos</div></div>
-    <div class="stat"><div class="stat-number" data-target="$COUNTIES">$COUNTIES</div><div class="stat-label">MO Counties Covered</div></div>
+    <div class="stat"><div class="stat-number" data-target="$WEB_COUNT">$WEB_COUNT</div><div class="stat-label">Open in a Browser</div></div>
 EOF
 
 SHARE="$PROJECT_COUNT open-source projects across $PILLAR_COUNT pillars — closing the access gaps that matter most."
@@ -235,8 +236,8 @@ jq -r "$README_JQ_DEFS"'
 cat > "$WORK_DIR/readme_impact" <<EOF
 | | | | |
 |:---:|:---:|:---:|:---:|
-| **$PILLAR_COUNT** | **$PROJECT_COUNT** | **$OPEN_SOURCE_COUNT** | **$COUNTIES** |
-| Pillars | Projects | Open-Source Repos | MO Counties Covered |
+| **$PILLAR_COUNT** | **$PROJECT_COUNT** | **$OPEN_SOURCE_COUNT** | **$WEB_COUNT** |
+| Pillars | Projects | Open-Source Repos | Open in a Browser |
 EOF
 
 # --- Homepage app: one door (big touch button) per project ---

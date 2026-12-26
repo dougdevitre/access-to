@@ -914,8 +914,8 @@ header {
 .donate-subtext {
   display: block;
   margin-top: 1rem;
-  font-size: 0.78rem;
-  color: rgba(255,255,255,0.4);
+  font-size: 0.875rem;
+  color: rgba(255,255,255,0.75);
   position: relative;
 }
 

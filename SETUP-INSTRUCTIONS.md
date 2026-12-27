@@ -28,11 +28,11 @@ git clone https://github.com/cotrackpro/.github.git
 cp .github/FUNDING.yml .github/FUNDING.yml
 cd .github
 git add FUNDING.yml
-git commit -m "Add org-level sponsor button with Stripe donation link"
+git commit -m "Add org-level sponsor button with Stripe support link"
 git push
 ```
 
-**Result:** Every repo under `cotrackpro` now shows the ❤️ Sponsor button linking to your Stripe donation page.
+**Result:** Every repo under `cotrackpro` now shows the ❤️ Sponsor button linking to your Stripe support page.
 
 ---
 
@@ -64,7 +64,7 @@ Open `SPONSOR-SECTION.md` and copy everything below the HTML comment into your r
 | Surface | What they see | Visibility |
 |---------|--------------|------------|
 | **Repo header** | ❤️ Sponsor button (from FUNDING.yml) | Every repo visitor |
-| **README.md** | Full tier table + donate badge | Anyone who scrolls the README |
+| **README.md** | Full tier table + support badge | Anyone who scrolls the README |
 | **SPONSORS.md** | Recognition list | Linked from README |
 | **GitHub org profile** | If you add a sponsor link to org README | Org page visitors |
 

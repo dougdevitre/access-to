@@ -26,9 +26,9 @@ Your support keeps CoTrackPro independent, child-centered, and free for the fami
 
 ## 🌰 Seed ($49+)
 
-## 🎁 Donors
+## 🛠️ Development supporters
 
-*Every contribution matters — [make a donation](https://buy.stripe.com/14AcN5gBJ6rRfm07Kz2cg0c)*
+*Every contribution matters — [support development with any amount](https://buy.stripe.com/14AcN5gBJ6rRfm07Kz2cg0c)*
 
 ---
 

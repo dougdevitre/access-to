@@ -1,8 +1,10 @@
 # CoTrackPro Sponsors
 
-Thank you to the individuals and organizations investing in child safety, access to justice, and open civic technology.
+Thank you to the individuals and organizations supporting child safety, access to justice, and open civic technology.
 
 Your support keeps CoTrackPro independent, child-centered, and free for the families and professionals who need it most.
+
+This is support for building and running free tools. It is not an investment or a charitable donation, and it brings no ownership or financial return.
 
 ---
 

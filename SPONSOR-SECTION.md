@@ -28,9 +28,9 @@ CoTrackPro is a child-centered, trauma-informed documentation and safety platfor
 | 🏗️ **Sustainer** | $2,500 | Partner + co-branded case study | [**Sponsor →**](https://buy.stripe.com/fZu28radleYn3Difd12cg0a) |
 | 🌟 **Visionary** | $5,000 | Sustainer + founding sponsor recognition | [**Sponsor →**](https://buy.stripe.com/4gM00jetBeYnddS6Gv2cg0b) |
 
-### 🎁 Make a donation (any amount)
+### 🛠️ Support development (any amount)
 
-[![Donate to CoTrackPro](https://img.shields.io/badge/Donate_Any_Amount-CoTrackPro-blue?style=for-the-badge&logo=stripe)](https://buy.stripe.com/14AcN5gBJ6rRfm07Kz2cg0c)
+[![Support CoTrackPro development](https://img.shields.io/badge/Support_development-CoTrackPro-blue?style=for-the-badge&logo=stripe)](https://buy.stripe.com/14AcN5gBJ6rRfm07Kz2cg0c)
 
 ---
 

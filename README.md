@@ -9,7 +9,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](https://opensource.org/licenses/MIT)
 [![Live Site](https://img.shields.io/badge/Live_Site-GitHub_Pages-222?style=for-the-badge&logo=github&logoColor=white)](https://dougdevitre.org/)
 <!-- BEGIN GENERATED:badges -->
-[![Projects](https://img.shields.io/badge/Projects-19-5B7A3A?style=for-the-badge)](https://dougdevitre.org/about.html#pillars)
+[![Projects](https://img.shields.io/badge/Projects-20-5B7A3A?style=for-the-badge)](https://dougdevitre.org/about.html#pillars)
 [![Pillars](https://img.shields.io/badge/Pillars-15-2D5A7B?style=for-the-badge)](https://dougdevitre.org/about.html#pillars)
 <!-- END GENERATED:badges -->
 
@@ -81,6 +81,7 @@ Each skill's `SKILL.md` file teaches Claude a specialized workflow — from scre
 | **Educator or curriculum designer** | [access-to-education](https://github.com/dougdevitre/access-to-education) — align lessons to Missouri K-12 standards with AI-powered planning |
 | **Domestic violence advocate** | [access-to-safety](https://github.com/dougdevitre/access-to-safety) — safety planning, risk assessment, and crisis resource navigation |
 | **Real estate professional** | [access-to-housing](https://github.com/dougdevitre/access-to-housing) — PropTech intelligence with Fair Housing compliance built in |
+| **Affordable housing provider or listing writer** | [access-to-housing-data](https://github.com/dougdevitre/access-to-housing-data) — free browser tools to write listings, spot possible Fair Housing problems, and make a web page of affordable homes |
 | **Workforce development staff** | [access-to-jobs](https://github.com/dougdevitre/access-to-jobs) — WIOA navigation and job matching across Missouri |
 | **Healthcare navigator** | [access-to-health](https://github.com/dougdevitre/access-to-health) — Medicaid/Medicare guidance and benefits enrollment support |
 | **Aspiring entrepreneur** | [access-to-business](https://github.com/dougdevitre/access-to-business) — Missouri startup guide with business launch tools |
@@ -117,6 +118,7 @@ flowchart LR
     subgraph LIVE ["Live and piloting"]
         direction TB
         access_to_food["<b>access-to-food</b><br/>Access to Food"]
+        access_to_housing_data["<b>access-to-housing-data</b><br/>Access to Housing Data"]
         access_to_justice["<b>access-to-justice</b><br/>Access to Justice"]
     end
     HUB --> LIVE
@@ -152,6 +154,7 @@ flowchart LR
 
     style HUB fill:#2D5A7B,stroke:#1A1A1A,color:#fff,stroke-width:3px
     style access_to_food fill:#94621F,stroke:#1A1A1A,color:#fff
+    style access_to_housing_data fill:#2D7A9B,stroke:#1A1A1A,color:#fff
     style access_to_justice fill:#3E4C6B,stroke:#1A1A1A,color:#fff
     style access_to_civics fill:#8A5A44,stroke:#1A1A1A,color:#fff
     style access_to_crew fill:#4F6F3A,stroke:#1A1A1A,color:#fff
@@ -181,12 +184,12 @@ flowchart LR
 | Pillar | Projects |
 |:-------|:---------|
 | **Food** | [Access to Food](https://github.com/dougdevitre/access-to-food) |
+| **Housing** | [Access to Housing Data](https://github.com/dougdevitre/access-to-housing-data) · [Access to Housing](https://github.com/dougdevitre/access-to-housing) |
 | **Justice** | [Access to Justice](https://github.com/dougdevitre/access-to-justice) |
 | **Civics** | [Access to Civics](https://github.com/dougdevitre/access-to-civics) · [Access to Data](https://github.com/dougdevitre/access-to-data) |
 | **Community** | [Block Crew](https://github.com/dougdevitre/access-to-crew) |
 | **Care** | Care Compass _(private beta, invite-only)_ · [Access for Seniors](https://github.com/dougdevitre/access-for-seniors) |
 | **Mobility** | Access to Freedom _(private beta, invite-only)_ |
-| **Housing** | [Access to Housing](https://github.com/dougdevitre/access-to-housing) |
 | **Jobs** | [Access to Jobs](https://github.com/dougdevitre/access-to-jobs) · [Access to HR](https://github.com/dougdevitre/access-to-hr) |
 | **Health** | [Access to Health](https://github.com/dougdevitre/access-to-health) |
 | **Business** | [Access to Business](https://github.com/dougdevitre/access-to-business) · [Access to Experts](https://github.com/dougdevitre/access-to-experts) |
@@ -205,6 +208,7 @@ flowchart LR
 | Project | Pillar | Scope | What it does | Status |
 |:--------|:-------|:------|:-------------|:-------|
 | [access-to-food](https://github.com/dougdevitre/access-to-food) · [live ↗](https://food.cotrackpro.com) | Food | Missouri | St. Louis food help: who to call today, how SNAP works and where to apply. The pantry map and event list are demos with sample data | ![Live](https://img.shields.io/badge/-Live-2E7D32?style=flat-square) |
+| [access-to-housing-data](https://github.com/dougdevitre/access-to-housing-data) · [live ↗](https://housing-data.dougdevitre.org) | Housing | Nationwide | Free tools for people who list homes: write a listing, spot possible Fair Housing problems, make a web page of affordable homes and fix listing files. No account needed | ![Live](https://img.shields.io/badge/-Live-2E7D32?style=flat-square) |
 | [access-to-justice](https://github.com/dougdevitre/access-to-justice) · [live ↗](https://dougdevitre.github.io/access-to-justice/) | Justice | Missouri | Civic transparency framework for Missouri family courts: 72 governance-protected metrics, an OSCA binder, and an interactive metric catalog | ![Pre-pilot](https://img.shields.io/badge/-Pre--pilot-3E4C6B?style=flat-square) |
 | [access-to-civics](https://github.com/dougdevitre/access-to-civics) · [live ↗](https://civics.dougdevitre.org) | Civics | Nationwide | Charter: a civic education game for ages 8-14 built on the official text of state constitutions, with five states so far | ![Beta](https://img.shields.io/badge/-Beta-8A5A44?style=flat-square) |
 | [access-to-crew](https://github.com/dougdevitre/access-to-crew) | Community | Missouri | St. Louis civic volunteering backend that turns 311 complaints into cleanup sessions, gated by a Tier-0 volunteer-safety classifier | ![Beta](https://img.shields.io/badge/-Beta-8A5A44?style=flat-square) |
@@ -357,7 +361,7 @@ They're independent but complementary. A person navigating one access gap often 
 <!-- BEGIN GENERATED:impact -->
 | | | | |
 |:---:|:---:|:---:|:---:|
-| **15** | **19** | **16** | **5** |
+| **15** | **20** | **17** | **6** |
 | Pillars | Projects | Open-Source Repos | Open in a Browser |
 <!-- END GENERATED:impact -->
 

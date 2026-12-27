@@ -84,7 +84,7 @@ describe('support box', () => {
   test.each(withBox)('%s links to the right two accounts', (page) => {
     const $ = cheerio.load(read(page));
     const links = $('.donate-actions a').map((_, a) => `${$(a).text()}: ${$(a).attr('href')}`).get();
-    expect(links).toEqual(['Support on Venmo: https://venmo.com/u/dougdevitre', 'Support on Cash App: https://cash.app/$DougDevitre']);
+    expect(links).toEqual(['Support on Venmo: https://venmo.com/u/dougdevitre', 'Support on Cash App: https://cash.app/$DouglasDevitre']);
   });
 
   test.each(pages)('%s has no button or link that says Donate', (page) => {

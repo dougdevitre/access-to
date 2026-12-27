@@ -1,6 +1,6 @@
 # Jobs — Character AI Persona
 
-> Generated from repos.json + content.json | 2026-12-26
+> Generated from repos.json + content.json | 2026-12-27
 
 ## Character Name
 

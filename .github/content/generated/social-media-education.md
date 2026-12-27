@@ -1,6 +1,6 @@
 # Education — Social Media Copy
 
-> Generated from repos.json + content.json | 2026-12-26
+> Generated from repos.json + content.json | 2026-12-27
 
 ## Twitter/X (280 chars)
 
@@ -11,7 +11,7 @@ Standards-aligned AI tools for Missouri educators. Free, open-source Claude Skil
 Align a lesson plan to Missouri Learning Standards with differentiation — now possible with a free AI skill. Access To Education gives educators a domain expert in their pocket. https://dougdevitre.org #OpenSource
 
 ### Stats Post
-15 pillars. 19 projects. 16 open source. 5 open in a browser. One mission: close the access gap. https://dougdevitre.org #AccessTo
+15 pillars. 20 projects. 17 open source. 6 open in a browser. One mission: close the access gap. https://dougdevitre.org #AccessTo
 
 ### Connection Post
 Education doesn't work alone. It connects to Jobs because real problems cross boundaries. That's the Access To difference. #CivicTech
@@ -35,7 +35,7 @@ What you can do:
 2. Generate a professional growth plan tied to student outcomes
 3. Design a cross-curricular unit connecting ELA and social studies
 
-It's part of the Access To ecosystem — 15 pillars, 19 projects, 16 of them open source.
+It's part of the Access To ecosystem — 15 pillars, 20 projects, 17 of them open source.
 
 Try it: github.com/dougdevitre/access-to-education
 Learn more: https://dougdevitre.org

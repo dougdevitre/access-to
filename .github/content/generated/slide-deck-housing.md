@@ -1,6 +1,6 @@
 # Housing — Slide Deck
 
-> Generated from repos.json + content.json | 2026-12-26
+> Generated from repos.json + content.json | 2026-12-27
 
 ---
 
@@ -74,9 +74,9 @@ Flow: safety → health → housing → services
 ## Slide 8: The Ecosystem
 
 - 15 pillars of human access
-- 19 active projects
-- 16 open-source repositories (MIT or Apache 2.0)
-- 5 projects open in a browser today
+- 20 active projects
+- 17 open-source repositories (MIT or Apache 2.0)
+- 6 projects open in a browser today
 - MIT open source — free forever
 
 ---

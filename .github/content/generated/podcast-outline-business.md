@@ -1,6 +1,6 @@
 # Business — Podcast Episode Outline (20-30 min)
 
-> Generated from repos.json + content.json | 2026-12-26
+> Generated from repos.json + content.json | 2026-12-27
 
 ## Episode Title
 
@@ -54,7 +54,7 @@ A deep dive into how AI-powered Claude Skills are closing the business access ga
 
 ## Segment 5: The Bigger Picture (5 min)
 
-- The Access To ecosystem: 15 pillars, 19 projects
+- The Access To ecosystem: 15 pillars, 20 projects
 - Founded by Doug Devitre (CoTrackPro)
 - Open source model: why free matters for civic tech
 - Built for: family court professionals, attorneys, social workers, employee assistance professionals, legal technologists

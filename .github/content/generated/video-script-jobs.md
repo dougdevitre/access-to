@@ -1,6 +1,6 @@
 # Jobs — Video Script (2-3 min)
 
-> Generated from repos.json + content.json | 2026-12-26
+> Generated from repos.json + content.json | 2026-12-27
 
 ## HOOK (0:00 - 0:15)
 
@@ -53,7 +53,7 @@ Each conversation is grounded in domain expertise — not generic AI."
 **Visual:** Hub-and-spokes diagram
 
 **Voiceover:**
-"Access To Jobs is part of a larger ecosystem — 15 pillars, 19 projects, 16 of them open source. And because people don't face one challenge at a time, Jobs connects directly to Education, Services, Housing."
+"Access To Jobs is part of a larger ecosystem — 15 pillars, 20 projects, 17 of them open source. And because people don't face one challenge at a time, Jobs connects directly to Education, Services, Housing."
 
 ---
 

@@ -88,6 +88,10 @@
     "access-to-data": {
       "adopter": "civic developers and local data groups",
       "pilot": "one small app built from a project idea"
+    },
+    "access-to-housing-data": {
+      "adopter": "affordable housing providers and people who write listings",
+      "pilot": "one provider's list of affordable homes as a page on its website"
     }
   }
 }
